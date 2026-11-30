@@ -52,7 +52,7 @@ Desh TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233
 
 Drama 24 | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/30554e50000b538aef52a9181052af56.jpg | https://vods2.aynaott.com/gseriesDrama/index.m3u8
 
-Dipto TV | Bangla | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
+Dipto TV | Bangla | https://i.imgur.com/F62GUqS.png | https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
 
 Ekattor TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg | https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
 
@@ -62,7 +62,7 @@ Ekhon TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e523
 
 ETV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0b5269c6ae6e8c382e43c2be02789c60_playmist_etv_400x400.jpg | https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
 
-GAZI TV HD | Bangla | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
+GAZI TV HD | Bangla | https://i.imgur.com/2Lzhiq6.png | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 
 Global TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg | https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
 
@@ -216,7 +216,7 @@ Moonbug Kids | Kids | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5
 
 Cartoon Network HD | Kids | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b299095de3e172c50d5aed933c0cde4e_goplay_cn_hd.png | https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
 
-Disney Channel | Kids | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | http://sm-monirul.top/@sm_iptv_bd/live.php?id=disney_channels&sm=.m3u8
+Disney Channel | Kids | https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg | http://sm-monirul.top/@sm_iptv_bd/live.php?id=disney_channels&sm=.m3u8
 
 TLC HD | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg | https://tvsen3.aynaott.com/EJagkNL2/index.m3u8
 
@@ -280,13 +280,13 @@ Euro Sport HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/
 
 Willow 2 | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg | https://tvsen7.aynaott.com/Sports1/index.m3u8
 
-Bein Sports 1 | Sports | https://live.indiansserials.com/img/aHR0cHM6Ly9pLnBvc3RpbWcuY2MvNDQxaEh0Z1ovMjAyNTAxMjBfMTkzNzQ2LnBuZw | https://edge22.358598.ir.cdn.ir/hls2/bein1.m3u8
+Bein Sports 1 | Sports | https://i.imgur.com/RLrMBlm.png | https://edge22.358598.ir.cdn.ir/hls2/bein1.m3u8
 
-beIN SPORTS XTRA 2 | Sports | https://live.indiansserials.com/img/aHR0cHM6Ly9pLnBvc3RpbWcuY2MvNDQxaEh0Z1ovMjAyNTAxMjBfMTkzNzQ2LnBuZw | https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
+beIN SPORTS XTRA 2 | Sports | https://i.ibb.co/HT49GPmB/XTRA-2.png | https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 
 RM TV | Sports | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
 
-ge TV | Sports | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
+ge TV | Sports | https://i.ibb.co/WGXHDnF/logo-ge-fast.png | https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
 
 Cricket Gold | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg | https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 
