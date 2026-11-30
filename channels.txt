@@ -116,7 +116,7 @@ Rajdhani TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/02/18/im
 
 # Thikana | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg | https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 
-Islamic TV | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_9153c795d2b51244806746e3f2bea9b2_goplay_new_logo.png | https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8
+Islamic TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_9153c795d2b51244806746e3f2bea9b2_goplay_new_logo.png | https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8
 
 Saudi Sunnah | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_fa345add92998f7f3b470b7e553d0e80_goplay_saudi_sunnah_tv_2009.webp | https://drk6xq0vhn.gpcdn.net/hls/saudi_sunnah.m3u8
 
@@ -268,11 +268,11 @@ Ten Sports HD Pakistan | Sports | https://robitv.com/lpassets/img/tvlogo/tvpng/t
 
 Ten Cricket HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png | https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 
-Sony Sports Ten 1 HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_af6fa94170db0440e5fb2e94d8e78ad2_goplay_thumbnail1.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+Sony Sports Ten 1 HD | Sports | https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 
-Sony Sports Ten 2 HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_92ae3e1f9f72a23d7435dc75a32c98bf_goplay_thumbnail_0002_sony_sports_ten_2_hd.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+Sony Sports Ten 2 HD | Sports | https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2/images/LOGO_HD/image.png | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
 
-Sony Sports Ten 5 HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+Sony Sports Ten 5 HD | Sports | https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5/images/LOGO_HD/image.png | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 
 A Sports | Sports | https://a-sports.tv/assets/img/logo/favicon.png | https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
 
