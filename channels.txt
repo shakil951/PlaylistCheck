@@ -5,66 +5,123 @@
 Farabi TV| Promo | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/Person_creating_branding_video_1080p_20261012145302.mp4
 
 Ananda TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg | https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
+
 Asian TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png | https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
-Asian TV Backup | Bangladeshi | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png | https://drk6xq0vhn.gpcdn.net/hls/asian_tv_720/index.m3u8
+
+Asian TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_76232b33acf48c015f1aecf7ee823b15_goplay_asian_tv_changed.png | https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
+
 ATN Bangla | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_4ff2f8e87d71747b70ab273686c9df9a_playmist_atn_bangla_400x400.jpg | https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
+
 ATN News | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c788f2e0bc6f83a4fdde6022843368a_playmist_atn_news_400x400.jpg | https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
 
 BTV NATIONAL HD | Bangla Entertainment | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/84c7f041c86c63b9acc2df8762b2935b.jpg | https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
+
 BTV CTG | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/0cff8323fa888ccb69dde38a6880f150.jpg | https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
 
 Bangla TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8fd7517559098b744a0595d094228d8d_playmist_bangla_tv_400x400.jpg | https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
-Bangla TV HD | Bangladeshi | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_84d8cdc2c55c5d0ab996e8f30cbfdeae_goplay_thumbnail.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd_720/index.m3u8
+
+Bijoy TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_9e8659752403fc02569b1498da0a6dc9_goplay_bijoy_tv.png | https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
+
+Bangla TV HD | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_59436f12f311b2604377b053404dec39_goplay_bangla_tv.png | https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
+
 Bangla Vision | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_15c72a2cb794593278c9e7efe4df32d5_playmist_bangla_vision_400x400.jpg | https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
+
 Bijoy TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82c9c8c5aa07c6b94a62cf2ffbe21375_playmist_bijoy_tv_400x400.jpg | https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
-Bijoy TV Backup| Bangladeshi | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82c9c8c5aa07c6b94a62cf2ffbe21375_playmist_bijoy_tv_400x400.jpg | https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv_720/index.m3u8
+
+Bijoy TV Backup| Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82c9c8c5aa07c6b94a62cf2ffbe21375_playmist_bijoy_tv_400x400.jpg | https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv_720/index.m3u8
+
 Boishakhi TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8a69251df11b66c4e85e7a2fe6d89286_playmist_boishakhi_tv_400x400.jpg | https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
-Channel 1 HD | Bangladeshi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/05/24/images_5ff887df2b4f1fbe657d9a72d6d775c4_goplay_channel_1_thumbnail.png?w=256 | https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
-Channel S HD | Bangladeshi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_50166d84954a8b627b7cd7f49d1a2117_goplay_thumbnail.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8
-Channel 24 | Bangladeshi | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
+
+Channel 1 HD | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_3d9200857004e4c889256ff6a962dc83_goplay_czanel_oozaner_logo.png | https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_1&sm=.m3u8
+
+Channel S HD | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_2d79e97cb63739feda3a7b5390cecc36_goplay_channel_s_bangladesh_logo.png | https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
+
+Channel 24 | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_434a11def0d35c6d5f3e170b2e7fdaef_goplay_logo_of_channel_24_bangladeshsvg.png | https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
+
 Channel 52 | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-26/images_9b7bab426198d5e39dea4b494cad717b_playmist_channel52.jpg | https://tvsen6.aynaott.com/channel52/index.m3u8
-Channel 9 | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0f3afa480f77dd7d97d49b449a05f3fa_playmist_channel_9_400x400.jpg | https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
-Channel 9 Backup| Bangladeshi | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0f3afa480f77dd7d97d49b449a05f3fa_playmist_channel_9_400x400.jpg | https://drk6xq0vhn.gpcdn.net/hls/channel_9_720/index.m3u8
+
+Channel 9 | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_42c7bce47c64da73636596cb922d4ff3_goplay_channel_9.png | https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
+
+Channel 9 Backup| Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0f3afa480f77dd7d97d49b449a05f3fa_playmist_channel_9_400x400.jpg | https://drk6xq0vhn.gpcdn.net/hls/channel_9_720/index.m3u8
 
 Channel I | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-01/images_99c9ba1977777337bdc037f79ed921ea_playmist_channel_i_400x400.jpg | https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
+
 DBC News | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_f38ba3f3f90338a11e3004e52cf804af_playmist_dbc_news_400x400.jpg | https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
+
 Desh TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_c852d6eba40e680a258e9e18aff2d9f2_playmist_desh_tv_400x400.jpg | https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
+
 Drama 24 | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/30554e50000b538aef52a9181052af56.jpg | https://vods2.aynaott.com/gseriesDrama/index.m3u8
+
 Dipto TV | Bangla | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
+
 Ekattor TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg | https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
+
 Ekattor TV Backup| Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg | https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
+
 Ekhon TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_2ae0833e484c0a032e46050cbb8c9cc0_playmist_ekhon_tv_400x400.jpg | https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
+
 ETV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0b5269c6ae6e8c382e43c2be02789c60_playmist_etv_400x400.jpg | https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
+
 GAZI TV HD | Bangla | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
+
 Global TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg | https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
-Global TV HD | Bangladeshi | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd_720/index.m3u8
+
+Global TV HD | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_d0735772a6e1b08fdea02d331e5449f1_goplay_global_tv_hd.png | https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
+
 Iqra Bangla | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_1e415d048ff6a503320fe9e8cb703345_playmist_iqra_bangla_tv_400x400.jpg | https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8
-Independent TV | Bangladeshi | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://drk6xq0vhn.gpcdn.net/hls/independent_tv_720/index.m3u8
+
+Independent TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a16607ae021b9ae68a7c7da96ef08520_goplay_independent_tv.png | https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
+
 Jamuna TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4be60fcb499d59949c222f746ece58f4_playmist_jamuna_tv_400x400.jpg | https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
-Jamuna TV Backup| Bangladeshi | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4be60fcb499d59949c222f746ece58f4_playmist_jamuna_tv_400x400.jpg | https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv_720/index.m3u8
+
+Jamuna TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0eb593da126b3f5586b07523213cada9_goplay_jamuna_tv_logosvg.webp | https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
+
+Jamuna TV Backup| Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4be60fcb499d59949c222f746ece58f4_playmist_jamuna_tv_400x400.jpg | https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv_720/index.m3u8
+
 Maasranga TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_9a9da509523ff5fa2e65e262fe3d0125_playmist_maasranga_tv_400x400.jpg | https://tvsen6.aynaott.com/maasrangatv/index.m3u8
+
 Maasranga TV Backup| Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_9a9da509523ff5fa2e65e262fe3d0125_playmist_maasranga_tv_400x400.jpg | https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8
+
 MADANI TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b8b896039b6eb685a11aab0b7b4a33d3_playmist_madani_tv_400x400.jpg | https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
-Movie Bangla | Entertainment | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://drk6xq0vhn.gpcdn.net/hls/movie_bangla_720/index.m3u8
+
+Movie Bangla | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_3e8f47cddd77211f31f2bbff01514abf_goplay_moviebanglatv_logo_2.png | https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8
+
 Mohona TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1c2c83a36e990c46964ce6ef25528d84_playmist_mohona_tv400x400.jpg | https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8
-Mohona TV Backup| Bangladeshi | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://drk6xq0vhn.gpcdn.net/hls/mohona_tv_720/index.m3u8
+
+Mohona TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_a05838feeaf2e8a3fcb97ccdbed08135_goplay_mohona_tv_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
+
 My TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_6131ede1b10602da29f1271fff0cda77_playmist_my_tv_400x400.jpg | https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
-Nagorik Tv | Entertainment | https://i.imgur.com/2cpHJKq.png | https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
+
+Nagorik Tv | Bangla | https://i.imgur.com/2cpHJKq.png | https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
+
 News 24 BD | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a401495935874d01a5dcd992c40c3a2d_playmist_news24.png | https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
+
 NEXUS TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_7e6104384dddd36f39e1a27fe0a61059_playmist_nexus_tv_400x400.jpg | https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
-Nexus TV Backup| Bangladeshi | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://drk6xq0vhn.gpcdn.net/hls/nexus_tv_720/index.m3u8
+
+Nexus TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_484e415f29a96429ceb5caab40bc6e64_goplay_nexus_tv_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
+
 NTV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg | https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
+
 NTV Europe | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_7eb39c04f7cf7ab782e6324c484d93e5_playmist_ntv_europe_400x400.jpg | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
+
 RTV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d6c5ece652161d2d88ed547f00343687_playmist_rtv_400x400.jpg | https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
+
 SA TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b6f2363fef23e117f9a13b7c185ce26c_playmist_satv.png | https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
+
 SA TV Backup| Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b6f2363fef23e117f9a13b7c185ce26c_playmist_satv.png | https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
-Star News HD | Bangladeshi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_df889b49845ef87c5da84d2eb1d7e020_goplay_thumbnail.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
-Rajdhani TV | Bangladeshi | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv_720/index.m3u8
-Thikana | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg | https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
-Saudi Quran | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/30/images_e2ad59ac552b906933bd328bd54177ce_goplay_thumbnail.jpg?w=640 | https://drk6xq0vhn.gpcdn.net/hls/saudi_quran_720/index.m3u8
-Saudi Sunnah | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/30/images_d9be9362d7b43cd11700a2843563244a_goplay_thumbnail.jpg?w=640 | https://drk6xq0vhn.gpcdn.net/hls/saudi_sunnah_720/index.m3u8
-Islam TV | Religious | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_bf2a332556cb4c5da9861e7b981aac1d_playmist_islam.jpg | https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
-Islamic TV | Religious | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_bf2a332556cb4c5da9861e7b981aac1d_playmist_islam.jpg  | https://drk6xq0vhn.gpcdn.net/hls/islamic_tv_720/index.m3u8
+
+Star News HD | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_df889b49845ef87c5da84d2eb1d7e020_goplay_thumbnail.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
+
+Rajdhani TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/02/18/images_1fedf13c4c31fe5b775188e77be9320d_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
+
+# Thikana | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg | https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
+
+Islamic TV | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_9153c795d2b51244806746e3f2bea9b2_goplay_new_logo.png | https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8
+
+Saudi Sunnah | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_fa345add92998f7f3b470b7e553d0e80_goplay_saudi_sunnah_tv_2009.webp | https://drk6xq0vhn.gpcdn.net/hls/saudi_sunnah.m3u8
+
+Saudi Quran | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c8c671768617f611928fc6370678eeab_goplay_kna_alkran_alkrymsvg.png | https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8
+
 # Deen TV | Religious | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_61c8b190119b0d1adbfde37c4b521043_playmist_deen_tv_400x400.jpg | https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
 
 # ==========================================
@@ -75,55 +132,128 @@ Star Jalsa HD | Kolkata Bangla | https://raw.githubusercontent.com/shamimpipon/R
 # Star Jalsa HD Server 2| Kolkata Bangla | https://raw.githubusercontent.com/shamimpipon/ROAR/main/Star%20Jalsha.png | https://cricbuzz.zibobdixserver.top/STAR_JALSHA_TATA/index.m3u8
 
 Jalsha Movies HD | Kolkata Bangla | https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png | https://iptvlive-beta.vercel.app/jalsha-movies/index.m3u8
-# Jalsha Movies HD Server 2| Kolkata Bangla | https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png | https://cricbuzz.zibobdixserver.top/JALSHA_TATA/index.m3u8
-ZEE Bangla | Entertainment | https://static.wikia.nocookie.net/etv-gspn-bangla/images/b/b1/Zee_Bangla_English_Int%27l_%282017%29.png | https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
 
+# Jalsha Movies HD Server 2| Kolkata Bangla | https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png | https://cricbuzz.zibobdixserver.top/JALSHA_TATA/index.m3u8
+
+ZEE Bangla | Kolkata Bangla | https://static.wikia.nocookie.net/etv-gspn-bangla/images/b/b1/Zee_Bangla_English_Int%27l_%282017%29.png | https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
+
+Zee Bangla | Kolkata Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_490166c66a4c6e6f960157aa423297cb_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8
+
+Zee Bangla Cinema | Kolkata Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_406462665185fb4f78c60b6471039b04_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
+
+Sony Aath | Kolkata Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_6256cf08603c88eeede97c20d3daae16_goplay_sony_aath.png | https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
+
+Colors Bangla HD| Entertainment | https://i.postimg.cc/3w6F5VZ5/20240822-231514.png | https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/2500.m3u8
 
 DD Bangla| Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_9cd5e0424aa0759556a829aa36fd4121_playmist_dd_bangla400x400.jpg | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
+
 Enter 10 Bangla| Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_fc0d1242765efd4c1494fbfe4ff65c7a_playmist_enter_10_bangla400x400.jpg | https://live-bangla.akamaized.net/liveabr/playlist.m3u8
+
 Kolkata TV| Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg | https://tvsen6.aynaott.com/kolkatatv/index.m3u8
+
 TV9 Bangla| Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c08302f7fbe506a998e74c89fcf08ac_playmist_tv9_bangla_400x400.jpg | https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
-Colors Bangla HD| Entertainment | https://i.postimg.cc/3w6F5VZ5/20240822-231514.png | https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/2500.m3u8
+
 
 # ==========================================
 #                 Hindi
 # ==========================================
 
-B4u Music | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/29/images_be71047d1656bbe5e92f232132bdeea5_goplay_thumbnail.jpg?w=480 | https://drk6xq0vhn.gpcdn.net/hls/b4u_music_720/index.m3u8
-B4u Movies | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/28/images_c4c12fb18404022a798a973692b692d2_goplay_1thumbnail.jpg?w=480 | https://drk6xq0vhn.gpcdn.net/hls/b4u_movies_720/index.m3u8
-Arirang World | Infotainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/06/08/thumbnails_09c28ab85b66ae893a84cf44a6f57a49_goplay_thumbnail_copy.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/arirang_world_720/index.m3u8
+B4u Music | Music | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_412382642cb04f0ba233cfedca6163c1_goplay_b4u_music.png | https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8
+
+Zing SD | Music | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_1a3929a056d16fc2e291a1dbc6efe9bd_goplay_b7d41c66_4a92_4220_82f2_3b2dd2886560.png | https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8
+
+B4u Movies | Movies | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_cff5bacfcff1a3652523af1bf377c3d4_goplay_b4u_movies_apac.png | https://drk6xq0vhn.gpcdn.net/hls/b4u_movies.m3u8
+
+Zee Cinema HD | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_008c9c1d3cb1877558402e77186779ca_goplay_1920x1080listb0707389e11d47edb651c329f76a0755.webp | https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8
+
+Zee Action | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_5926bf808102e1229a5ca88eef70f851_goplay_zee_action_2025svg.webp | https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8
+
+Zee Anmol | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_91e5c02f768a89fd2261c4863ff3667b_goplay_1f05eec6_0454_4932_b8b5_4fc57f1ad78d.png | https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
+
+Zee Cafe HD | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_3f444c12fb8036e614a6480fe0d98d6e_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/zee_café_f4rn9wp5kx2tm7v.m3u8
+
+And Picture | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c94b5f83043674fcdf5a635173a20c50_goplay_pictures_2025.png | https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8
+
+Zee TV | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_3de6884775556b76a0b53b487f2c2f2a_goplay_zee_tv_2025.png | https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
+
+And TV | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c8c8363d40c03860dd54ec8ce5dfe7d2_goplay_tv_2025svg.png | https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8
+
+Sony Max | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_e32e56760c9238d54c4d083eba29bbd9_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8
+
+Sony Max HD | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/15/images_d0973e7bddfb87c002039249990c654b_goplay_sony_set_max.png | https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
+
+Sony Max 2 | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a44175bbeaf80906baf0af347ddfdf45_goplay_sony_max_2.png | https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
+
+Sony Pix HD | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_651fa871861df50c04ffe8046e94c946_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
+
+Sony SAB HD | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_c5e3559930815055197d5346fa49fbbf_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
+
+Sony Entertainmaint HD | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/05/thumbnails_408aac7163ee7acbd61e1e83e0123527_goplay_thumbnail_copy.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
+
+Ifilm | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_051cb21d4a66fd2d5a8cc36df5fb3c5d_goplay_irib_ifilm.webp | https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8
+
+HBO 2 | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2e95a01c1a6b96b71670420cfd9d8cbc_playmist_hbo_2400x400.jpg | https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
+
+Hum Sitarey | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_3e4d2bdc0a208332c7748f5376d1413d_goplay_hum_sitaray_logo.png | https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
+
 Hum TV | Entertainment | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-11-05/images_868f4d3f6f0045f3563707cd0187548f_playmist_hum_tv_logo.jpg | https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
-Hum TV Backup| Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/31/images_2f9d0c6664d64ae4a4e2842353d51d2a_goplay_thumbnail.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/hum_tv_720/index.m3u8
-Hum Masala | Infotainment | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/31/images_8dd2c8fa065c7b3a2f44c0d01381de02_goplay_thumbnail.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/hum_masala_720/index.m3u8
+
+Hum TV | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_e06d0f8c28fe786e08af5fef0401be0d_goplay_1765932.png | https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
+
+Hum Masala | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_52beceb4e6630503fb7bbae78c8e40b1_goplay_a2b8c319049127765bb9e0eea3f5.png | https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8
+
+Arirang World | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/06/08/thumbnails_09c28ab85b66ae893a84cf44a6f57a49_goplay_thumbnail_copy.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/arirang_world_720/index.m3u8
+
+Lotus Macau | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b14212708a6487d774cad15c8bfcfeb5_goplay_lotus_macau.png | https://drk6xq0vhn.m3u8
+
+KBS World | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_2451ada72fcf1bd5a847a83c3a3ae860_goplay_thumbnail_1.png | https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
 
 # ==========================================
 #                   TEST
 # ==========================================
 
-COOKING TV | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_f5344290cda1e9555c30db58c4e3d00e_playmist_cooking_tv_400x400.jpg | https://tvsen3.aynaott.com/s2FwmdbM/index.m3u8
-HBO 2 | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2e95a01c1a6b96b71670420cfd9d8cbc_playmist_hbo_2400x400.jpg | https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
-HISTORY TV | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5996545c3aa998805349c10a3677c877_playmist_history_channel_400x400.jpg | https://tvsen3.aynaott.com/np3JstRE/index.m3u8
-Pix 11 | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_df5bc6edb722446e3223f42772b0919e_playmist_pix11_400x400.jpg | https://tvsen3.aynaott.com/GPHeknR5/index.m3u8
-TLC HD | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg | https://tvsen3.aynaott.com/EJagkNL2/index.m3u8
-Travel Channel | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_053d8306bf2a107696349e9a93083e6b_playmist_travel_channel_400x400.jpg | https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8
 Moonbug Kids | Kids | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_4be00646d9e8f7a973d43b52166407ff_playmist_moonbug_kids400x400.jpg | https://moonbug-rokuus.amagi.tv/playlist.m3u8
-PBS Kids | Kids | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_ab1b8e6f265620cd2720adc23bd2ba0e_playmist_pbs_kids_400x400.jpg | https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
-TVC Arabic Kids | Kids | https://s3.aynaott.com/storage/31957d5960d3a36d8f9ca4d5a56eee96 | https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8
-TVCARiB Kids & Teens | Kids | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_fbef127efb1f4148d2730e59a78a9662_playmist_tvcarib_kids_teens400x400.jpg | https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
+
+Cartoon Network HD | Kids | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b299095de3e172c50d5aed933c0cde4e_goplay_cn_hd.png | https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
 
 Disney Channel | Kids | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | http://sm-monirul.top/@sm_iptv_bd/live.php?id=disney_channels&sm=.m3u8
 
-TLC HD | Infotainment | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/29/images_3b88f22349b865a2cf2ed44751cf55c6_goplay_thumbnail1.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/tlc_hd_720/index.m3u8
-ID HD | Infotainment | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/29/images_de7eacf34a8a40b0b737867da00be2a9_goplay_thumbnails.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/id_hd_720/index.m3u8
-Discovery Science | Infotainment | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/27/images_78709d7b05f4f4c103eaa542be3477e9_goplay_thumbnail.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/discovery_science_720/index.m3u8
-Animal Planet HD | Infotainment | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/28/images_3e72e884f5211de44fb095fc83651675_goplay_thumbnail.png?w=256 | https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd_720/index.m3u8
-Discovery HD | Infotainment | https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/28/images_555888688bec804b437fcbd8c7b8380b_goplay_thumbnail1.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/discovery_hd_720/index.m3u8
+TLC HD | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg | https://tvsen3.aynaott.com/EJagkNL2/index.m3u8
+
+TLC HD | Lifestyle | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_538220b15d27632ae165c68563f01227_goplay_tlc_hd.png | https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
+
+ID HD | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png | https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
+
+Discovery Science | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_5e947aae8d9edfdd743ab96b9c4e2c97_goplay_discovery_science.png | https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8
+
+Animal Planet HD | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_dfc9c7b10c3d0dcc31d2300bd449e47c_goplay_animal_planet_hd.png | https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
+
+Discovery HD | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png | https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
+
+Turbo India | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9be8394a0123e0ce6f996a2727034a30_goplay_discovery_turbo.png | https://drk6xq0vhn.gpcdn.net/hls/discovery_turbo.m3u8
+
+COOKING TV | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_f5344290cda1e9555c30db58c4e3d00e_playmist_cooking_tv_400x400.jpg | https://tvsen3.aynaott.com/s2FwmdbM/index.m3u8
+
+HISTORY TV | Documentary | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5996545c3aa998805349c10a3677c877_playmist_history_channel_400x400.jpg | https://tvsen3.aynaott.com/np3JstRE/index.m3u8
+
+Pix 11 | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_df5bc6edb722446e3223f42772b0919e_playmist_pix11_400x400.jpg | https://tvsen3.aynaott.com/GPHeknR5/index.m3u8
+
+Travel Channel | Documentary | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_053d8306bf2a107696349e9a93083e6b_playmist_travel_channel_400x400.jpg | https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8
 
 Accu Weather | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a220fac6da08a832112ea4603c9a3c33_playmist_accu_weather_400x400.jpg | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
-Aljazeera News | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c8ecdf803a94e7b04619fb573f201146_playmist_aljazeera_news400x400.jpg | https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+
+Al Jazeera | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c8ecdf803a94e7b04619fb573f201146_playmist_aljazeera_news400x400.jpg | https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+
+Al Jazeera | News | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_ffa66f6c95774c36936ff28678431ef7_goplay_aljazeera.png | https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int.m3u8
+
 BBC News | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_bea6d56aa19a59e2bc272736880a97f3_playmist_bbc_news_400x400.jpg | https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
 
+CNA | News | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_d059425e25c48416a4c968db0c9b02c6_goplay_cna_new_logosvg.webp | https://drk6xq0vhn.gpcdn.net/hls/cna_sd.m3u8
+
 CNN | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_3ce5ce236141274767c8ee8148b88a5d_playmist_cnn_400x400.jpg | https://tvsen6.aynaott.com/cnn/index.m3u8
+
+CNN | News | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_1dcd2141e57fbf909cf78b9c5e450900_goplay_cnn.png | https://drk6xq0vhn.gpcdn.net/hls/cnn_sd.m3u8
+
 DW News | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_e9cbcb0f33668b33e4b5dd06143aa1c6_playmist_dw400x400.jpg | https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
 
 # ==========================================
@@ -131,23 +261,32 @@ DW News | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6
 # ==========================================
 
 T Sports HD | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg | https://playztv-apps.pages.dev/ptv-sports/index.m3u8
+
 T Sports HD Backup| Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg | https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
 
 Ten Sports HD Pakistan | Sports | https://robitv.com/lpassets/img/tvlogo/tvpng/ten_sports.png | https://live.msnetworks.net/ten-sports/master.m3u8
-Ten Cricket HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/03/images_90286f0acbbf34b9a810a209e51ee440_goplay_thumbnail.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
+
+Ten Cricket HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png | https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
+
+Sony Sports Ten 1 HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_af6fa94170db0440e5fb2e94d8e78ad2_goplay_thumbnail1.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+
+Sony Sports Ten 2 HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_92ae3e1f9f72a23d7435dc75a32c98bf_goplay_thumbnail_0002_sony_sports_ten_2_hd.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+
+Sony Sports Ten 5 HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+
 A Sports | Sports | https://a-sports.tv/assets/img/logo/favicon.png | https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
+
+Euro Sport HD | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a4ea42a165b75f1bdc41852e20ebe446_goplay_euro_sports_hd.png | https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+Willow 2 | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg | https://tvsen7.aynaott.com/Sports1/index.m3u8
 
 Bein Sports 1 | Sports | https://live.indiansserials.com/img/aHR0cHM6Ly9pLnBvc3RpbWcuY2MvNDQxaEh0Z1ovMjAyNTAxMjBfMTkzNzQ2LnBuZw | https://edge22.358598.ir.cdn.ir/hls2/bein1.m3u8
 
 beIN SPORTS XTRA 2 | Sports | https://live.indiansserials.com/img/aHR0cHM6Ly9pLnBvc3RpbWcuY2MvNDQxaEh0Z1ovMjAyNTAxMjBfMTkzNzQ2LnBuZw | https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 
 RM TV | Sports | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+
 ge TV | Sports | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
-Willow TV | Sports | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
-
-Willow 2 | Sports | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://tvsen7.aynaott.com/Sports1/index.m3u8
-
-Fox Cricket | Sports | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 
 Cricket Gold | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg | https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 
