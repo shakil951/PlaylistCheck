@@ -1,7 +1,7 @@
 #EXTM3U
 # Developer: Farabi Ahmed Shakil
-# Last Update: 30-Nov-2026 05:58 AM
-# Total Channels: 133
+# Last Update: 09-Dec-2026 12:22 PM
+# Total Channels: 233
 
 #EXTINF:-1 tvg-logo="https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp" group-title="Promo",Farabi TV
 https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/Person_creating_branding_video_1080p_20261012145302.mp4
@@ -213,6 +213,99 @@ https://tvsen6.aynaott.com/kolkatatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c08302f7fbe506a998e74c89fcf08ac_playmist_tv9_bangla_400x400.jpg" group-title="Kolkata Bangla",TV9 Bangla
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Jalsha_HD.png" group-title="Bengali Entertainment",Star Jalsha HD
+http://live.balajibroadband.com:3500/live/317.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Jalsa_Movies_HD.png" group-title="Bengali Entertainment",Jalsha Movies HD
+http://live.balajibroadband.com:3500/live/457.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Colors_Bengali_HD.png" group-title="Bengali Entertainment",Colors Bangla HD
+http://live.balajibroadband.com:3500/live/756.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Colors_Bangla_Cinema.png" group-title="Bengali Entertainment",Colors Bangla Cinema
+http://live.balajibroadband.com:3500/live/1657.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/SonyAATH.png" group-title="Bengali Entertainment",Sony aath
+http://live.balajibroadband.com:3500/live/697.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Aakaash_bangla.png" group-title="Bengali Entertainment",Aakash Aath
+http://live.balajibroadband.com:3500/live/698.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Sun_Bangla.png" group-title="Bengali Entertainment",Sun Bangla
+http://live.balajibroadband.com:3500/live/1669.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Rupashi_Bangla.png" group-title="Bengali Entertainment",Rupashi Bangla
+http://live.balajibroadband.com:3500/live/3005.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Rongeen_TV.png" group-title="Bengali Entertainment",Rongeen TV
+http://live.balajibroadband.com:3500/live/1667.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Cine_Jomjomat.png" group-title="Bengali Entertainment",Cine Jomjomat
+http://live.balajibroadband.com:3500/live/3518.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/ZBCINEMA.png" group-title="Bengali Entertainment",ZB Cinema
+http://live.balajibroadband.com:3500/live/3322.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/RPlusGold.png" group-title="Bengali Entertainment",R Plus Gold
+http://live.balajibroadband.com:3500/live/3538.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Maya_Tv.png" group-title="Bengali Entertainment",Maya Tv
+http://live.balajibroadband.com:3500/live/3008.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Friends_TV.png" group-title="Bengali Entertainment",Friends TV
+http://live.balajibroadband.com:3500/live/2354.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/DiscoveryHDBen.png" group-title="Bengali Kids & Infotainment",Discovery HD Bengali
+http://live.balajibroadband.com:3500/live/3428.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Discovery_Channel_Bengali.png" group-title="Bengali Kids & Infotainment",Discovery Bengali
+http://live.balajibroadband.com:3500/live/573.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Nick_Bangla.png" group-title="Bengali Kids & Infotainment",Nick Bangla
+http://live.balajibroadband.com:3500/live/1341.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Sonic_Bangla.png" group-title="Bengali Kids & Infotainment",Sonic Bangla
+http://live.balajibroadband.com:3500/live/1345.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/zbcatun.png" group-title="Bengali Kids & Infotainment",ZB Cartoon
+http://live.balajibroadband.com:3500/live/3321.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Sangeet_Bangla.png" group-title="Bengali Music",Sangeet Bangla
+http://live.balajibroadband.com:3500/live/740.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Dhoom_Music_Bangla.png" group-title="Bengali Music",Dhoom Music Bangla
+http://live.balajibroadband.com:3500/live/3006.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Mon_TV_Bangla.png" group-title="Bengali Music",Mon TV Bangla
+http://live.balajibroadband.com:3500/live/3298.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/zbmusic.png" group-title="Bengali Music",ZB Music
+http://live.balajibroadband.com:3500/live/3319.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/ABP_Ananda.png" group-title="Bengali News",ABP Ananda
+http://live.balajibroadband.com:3500/live/672.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/24_Ghanta_TV.png" group-title="Bengali News",Zee 24 Ghanta
+http://live.balajibroadband.com:3500/live/464.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/9xm.png" group-title="Music",9XM
+http://live.balajibroadband.com:3500/live/587.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/9XJalwa.png" group-title="Music",9X Jalwa
+http://live.balajibroadband.com:3500/live/440.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/MTV_HD_Plus.png" group-title="Music",MTV HD
+http://live.balajibroadband.com:3500/live/1145.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/B4U_Music.png" group-title="Music",B4U Music
+http://live.balajibroadband.com:3500/live/183.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Zoom.png" group-title="Music",ZOOM
+http://live.balajibroadband.com:3500/live/592.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Music_India.png" group-title="Music",Music India
+http://live.balajibroadband.com:3500/live/250.m3u8
+
 #EXTINF:-1 tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_412382642cb04f0ba233cfedca6163c1_goplay_b4u_music.png" group-title="Music",B4u Music
 https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8
 
@@ -261,6 +354,108 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
 #EXTINF:-1 tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/05/thumbnails_408aac7163ee7acbd61e1e83e0123527_goplay_thumbnail_copy.jpg" group-title="Hindi",Sony Entertainmaint HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
 
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Plus_HD.png" group-title="Hindi Entertainment",Star Plus HD
+http://live.balajibroadband.com:3500/live/1132.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/ColorsHD.png" group-title="Hindi Entertainment",Colors HD
+http://live.balajibroadband.com:3500/live/144.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Sony_HD.png" group-title="Hindi Entertainment",SET HD
+http://live.balajibroadband.com:3500/live/291.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/SonySAB.png" group-title="Hindi Entertainment",Sony SAB HD
+http://live.balajibroadband.com:3500/live/471.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Bharat_HD.png" group-title="Hindi Entertainment",Star Bharat HD
+http://live.balajibroadband.com:3500/live/931.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/SonyPAL.png" group-title="Hindi Entertainment",Sony Pal
+http://live.balajibroadband.com:3500/live/474.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/SonyWAH.png" group-title="Hindi Entertainment",Sony Wah
+http://live.balajibroadband.com:3500/live/1393.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/ColorsRishtey.png" group-title="Hindi Entertainment",Colors Rishtey
+http://live.balajibroadband.com:3500/live/279.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Utsav.png" group-title="Hindi Entertainment",Star Utsav
+http://live.balajibroadband.com:3500/live/1143.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/EPIC_TV.png" group-title="Hindi Entertainment",EPIC TV
+http://live.balajibroadband.com:3500/live/3382.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/SUN_Neo.png" group-title="Hindi Entertainment",Sun Neo HD
+http://live.balajibroadband.com:3500/live/3088.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Shemaroo_TV.png" group-title="Hindi Entertainment",Shemaroo TV
+http://live.balajibroadband.com:3500/live/1961.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Shemaroo_Umang.png" group-title="Hindi Entertainment",Shemaroo Umang
+http://live.balajibroadband.com:3500/live/2078.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Gold_HD.png" group-title="Hindi Movies",Star Gold HD
+http://live.balajibroadband.com:3500/live/156.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Gold_2_HD.png" group-title="Hindi Movies",Star Gold 2 HD
+http://live.balajibroadband.com:3500/live/3096.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Gold_Select_HD.png" group-title="Hindi Movies",Star Gold Select HD
+http://live.balajibroadband.com:3500/live/1113.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Gold_Romance.png" group-title="Hindi Movies",Star Gold Romance
+http://live.balajibroadband.com:3500/live/3097.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Gold_Thrills.png" group-title="Hindi Movies",Star Gold Thrills
+http://live.balajibroadband.com:3500/live/3098.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/SonyMAX.png" group-title="Hindi Movies",Sony Max HD
+http://live.balajibroadband.com:3500/live/476.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/SonyMAX2.png" group-title="Hindi Movies",Sony MAX2
+http://live.balajibroadband.com:3500/live/483.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/ColorsCineplexHD.png" group-title="Hindi Movies",Colors Cineplex HD
+http://live.balajibroadband.com:3500/live/1477.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/ColorsCineplexBollywood.png" group-title="Hindi Movies",Colors Cineplex Bollywood
+http://live.balajibroadband.com:3500/live/1763.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/ColorsCineplexSuperhit.png" group-title="Hindi Movies",Colors Cineplex Superhit
+http://live.balajibroadband.com:3500/live/1450.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/b4u_movies.png" group-title="Hindi Movies",B4U Movies
+http://live.balajibroadband.com:3500/live/182.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/B4U_Kadak.png" group-title="Hindi Movies",B4U Kadak
+http://live.balajibroadband.com:3500/live/1295.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Utsav_Movies.png" group-title="Hindi Movies",Star Utsav Movies
+http://live.balajibroadband.com:3500/live/1136.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/smrbol.png" group-title="Hindi Movies",Shemaroo Bollywood
+http://live.balajibroadband.com:3500/live/3075.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_HD.png" group-title="English Movies & Entertainment",Star Movies HD
+http://live.balajibroadband.com:3500/live/1104.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_Select_HD.png" group-title="English Movies & Entertainment",Star Movies Select HD
+http://live.balajibroadband.com:3500/live/1110.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Movies_Now_HD.png" group-title="English Movies & Entertainment",Movies Now HD
+http://live.balajibroadband.com:3500/live/151.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/MNPLUS.png" group-title="English Movies & Entertainment",MN+ HD
+http://live.balajibroadband.com:3500/live/477.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Movies_Now2_HD.png" group-title="English Movies & Entertainment",MNX HD
+http://live.balajibroadband.com:3500/live/877.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/SonyPIX.png" group-title="English Movies & Entertainment",Sony Pix HD
+http://live.balajibroadband.com:3500/live/762.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Colors_Infinity_HD.png" group-title="English Movies & Entertainment",Colors Infinity HD
+http://live.balajibroadband.com:3500/live/1158.m3u8
+
 #EXTINF:-1 tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_051cb21d4a66fd2d5a8cc36df5fb3c5d_goplay_irib_ifilm.webp" group-title="Hindi",Ifilm
 https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8
 
@@ -288,14 +483,104 @@ https://drk6xq0vhn.m3u8
 #EXTINF:-1 tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_2451ada72fcf1bd5a847a83c3a3ae860_goplay_thumbnail_1.png" group-title="Entertainment",KBS World
 https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
 
-#EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_4be00646d9e8f7a973d43b52166407ff_playmist_moonbug_kids400x400.jpg" group-title="Kids",Moonbug Kids
-https://moonbug-rokuus.amagi.tv/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b299095de3e172c50d5aed933c0cde4e_goplay_cn_hd.png" group-title="Kids",Cartoon Network HD
 https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Kids",Disney Channel
 http://sm-monirul.top/@sm_iptv_bd/live.php?id=disney_channels&sm=.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/CNHDEnglish.png" group-title="Kids",Cartoon Network HD+ English
+http://live.balajibroadband.com:3500/live/1079.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/CNHDHindi.png" group-title="Kids",Cartoon Network HD+ Hindi
+http://live.balajibroadband.com:3500/live/3436.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Pogo_Hindi.png" group-title="Kids",Pogo Hindi
+http://live.balajibroadband.com:3500/live/559.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Nick_HD_Plus.png" group-title="Kids",Nick HD+
+http://live.balajibroadband.com:3500/live/1226.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Nick_Hindi.png" group-title="Kids",Nick Hindi
+http://live.balajibroadband.com:3500/live/545.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Nick_Junior.png" group-title="Kids",Nick Junior
+http://live.balajibroadband.com:3500/live/544.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/sonic_Hindi.png" group-title="Kids",Sonic Hindi
+http://live.balajibroadband.com:3500/live/815.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Disney_Channel.png" group-title="Kids",Disney Channel
+http://live.balajibroadband.com:3500/live/1373.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Disney_Junior.png" group-title="Kids",Disney Junior
+http://live.balajibroadband.com:3500/live/1374.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Disney_International_HD.png" group-title="Kids",Disney International HD
+http://live.balajibroadband.com:3500/live/1375.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Hungama.png" group-title="Kids",Hungama
+http://live.balajibroadband.com:3500/live/1391.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Super_Hungama.png" group-title="Kids",Super Hungama
+http://live.balajibroadband.com:3500/live/1392.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/SonyYAYHin.png" group-title="Kids",Sony Yay Hindi
+http://live.balajibroadband.com:3500/live/872.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/DiscoveryKidsHin.png" group-title="Kids",Discovery Kids Hindi
+http://live.balajibroadband.com:3500/live/554.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/DuckTV.png" group-title="Kids",Duck TV
+http://live.balajibroadband.com:3500/live/3537.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/DiscoveryHDEng.png" group-title="Infotainment & Lifestyle",Discovery HD English
+http://live.balajibroadband.com:3500/live/463.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/DiscoveryHDHin.png" group-title="Infotainment & Lifestyle",Discovery HD Hindi
+http://live.balajibroadband.com:3500/live/3444.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/National_Geographic_HD.png" group-title="Infotainment & Lifestyle",National Geographic HD
+http://live.balajibroadband.com:3500/live/1335.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Nat_Geo_Wild_HD.png" group-title="Infotainment & Lifestyle",Nat Geo Wild HD
+http://live.balajibroadband.com:3500/live/1332.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/AnimalPlanetHDEng.png" group-title="Infotainment & Lifestyle",Animal Planet HD English
+http://live.balajibroadband.com:3500/live/286.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/AnimalPlanetHDHin.png" group-title="Infotainment & Lifestyle",Animal Planet HD Hindi
+http://live.balajibroadband.com:3500/live/3451.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/History_HD.png" group-title="Infotainment & Lifestyle",History TV18 HD
+http://live.balajibroadband.com:3500/live/146.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/History_18_Hindi.png" group-title="Infotainment & Lifestyle",History TV18 HD Hindi
+http://live.balajibroadband.com:3500/live/578.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/SonyBBCEarthEng.png" group-title="Infotainment & Lifestyle",Sony BBC Earth HD English
+http://live.balajibroadband.com:3500/live/852.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/DiscoveryScienceEng.png" group-title="Infotainment & Lifestyle",Discovery Science English
+http://live.balajibroadband.com:3500/live/568.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Discovery_Turbo.png" group-title="Infotainment & Lifestyle",Discovery Turbo
+http://live.balajibroadband.com:3500/live/541.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/IDHDEnglish.png" group-title="Infotainment & Lifestyle",Investigation Discovery HD English
+http://live.balajibroadband.com:3500/live/3435.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/IDHDHindi.png" group-title="Infotainment & Lifestyle",Investigation Discovery HD Hindi
+http://live.balajibroadband.com:3500/live/3434.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Travel_XP_HD.png" group-title="Infotainment & Lifestyle",Travelxp HD
+http://live.balajibroadband.com:3500/live/164.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/TLCHDEnglish.png" group-title="Infotainment & Lifestyle",TLC HD English
+http://live.balajibroadband.com:3500/live/479.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Food_Food.png" group-title="Infotainment & Lifestyle",Food Food
+http://live.balajibroadband.com:3500/live/561.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg" group-title="English",TLC HD
 https://tvsen3.aynaott.com/EJagkNL2/index.m3u8
@@ -401,4 +686,19 @@ https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_4af9a282522f487a6ed41692f99baad6_playmist_tnt_sports_1400x400.jpg" group-title="Sports",TNT Sport 1
 https://tvsen5.aynaott.com/asdfadsf/index.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Ten_HD.png" group-title="Sports",Sony Ten 1 HD
+http://live.balajibroadband.com:3500/live/162.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Ten2_HD.png" group-title="Sports",Sony Ten 2 HD
+http://live.balajibroadband.com:3500/live/891.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Ten3_HD.png" group-title="Sports",Sony Ten 3 HD Hindi
+http://live.balajibroadband.com:3500/live/892.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Six_HD.png" group-title="Sports",Sony Ten 5 HD
+http://live.balajibroadband.com:3500/live/155.m3u8
+
+#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Dsports_HD.png" group-title="Sports",Eurosport HD
+http://live.balajibroadband.com:3500/live/875.m3u8
 
