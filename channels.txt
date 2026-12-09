@@ -153,10 +153,73 @@ Kolkata TV| Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-
 
 TV9 Bangla| Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c08302f7fbe506a998e74c89fcf08ac_playmist_tv9_bangla_400x400.jpg | https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 
+Star Jalsha HD | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Star_Jalsha_HD.png | http://live.balajibroadband.com:3500/live/317.m3u8
+
+Jalsha Movies HD | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Jalsa_Movies_HD.png | http://live.balajibroadband.com:3500/live/457.m3u8
+
+Colors Bangla HD | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Colors_Bengali_HD.png | http://live.balajibroadband.com:3500/live/756.m3u8
+
+Colors Bangla Cinema | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Colors_Bangla_Cinema.png | http://live.balajibroadband.com:3500/live/1657.m3u8
+
+Sony aath | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/SonyAATH.png | http://live.balajibroadband.com:3500/live/697.m3u8
+
+Aakash Aath | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Aakaash_bangla.png | http://live.balajibroadband.com:3500/live/698.m3u8
+
+Sun Bangla | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Sun_Bangla.png | http://live.balajibroadband.com:3500/live/1669.m3u8
+
+Rupashi Bangla | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Rupashi_Bangla.png | http://live.balajibroadband.com:3500/live/3005.m3u8
+
+Rongeen TV | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Rongeen_TV.png | http://live.balajibroadband.com:3500/live/1667.m3u8
+
+Cine Jomjomat | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Cine_Jomjomat.png | http://live.balajibroadband.com:3500/live/3518.m3u8
+
+ZB Cinema | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/ZBCINEMA.png | http://live.balajibroadband.com:3500/live/3322.m3u8
+
+R Plus Gold | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/RPlusGold.png | http://live.balajibroadband.com:3500/live/3538.m3u8
+
+Maya Tv | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Maya_Tv.png | http://live.balajibroadband.com:3500/live/3008.m3u8
+
+Friends TV | Bengali Entertainment | http://live.balajibroadband.com/jtvimage/Friends_TV.png | http://live.balajibroadband.com:3500/live/2354.m3u8
+
+Discovery HD Bengali | Bengali Kids & Infotainment | http://live.balajibroadband.com/jtvimage/DiscoveryHDBen.png | http://live.balajibroadband.com:3500/live/3428.m3u8
+
+Discovery Bengali | Bengali Kids & Infotainment | http://live.balajibroadband.com/jtvimage/Discovery_Channel_Bengali.png | http://live.balajibroadband.com:3500/live/573.m3u8
+
+Nick Bangla | Bengali Kids & Infotainment | http://live.balajibroadband.com/jtvimage/Nick_Bangla.png | http://live.balajibroadband.com:3500/live/1341.m3u8
+
+Sonic Bangla | Bengali Kids & Infotainment | http://live.balajibroadband.com/jtvimage/Sonic_Bangla.png | http://live.balajibroadband.com:3500/live/1345.m3u8
+
+ZB Cartoon | Bengali Kids & Infotainment | http://live.balajibroadband.com/jtvimage/zbcatun.png | http://live.balajibroadband.com:3500/live/3321.m3u8
+
+Sangeet Bangla | Bengali Music | http://live.balajibroadband.com/jtvimage/Sangeet_Bangla.png | http://live.balajibroadband.com:3500/live/740.m3u8
+
+Dhoom Music Bangla | Bengali Music | http://live.balajibroadband.com/jtvimage/Dhoom_Music_Bangla.png | http://live.balajibroadband.com:3500/live/3006.m3u8
+
+Mon TV Bangla | Bengali Music | http://live.balajibroadband.com/jtvimage/Mon_TV_Bangla.png | http://live.balajibroadband.com:3500/live/3298.m3u8
+
+ZB Music | Bengali Music | http://live.balajibroadband.com/jtvimage/zbmusic.png | http://live.balajibroadband.com:3500/live/3319.m3u8
+
+ABP Ananda | Bengali News | http://live.balajibroadband.com/jtvimage/ABP_Ananda.png | http://live.balajibroadband.com:3500/live/672.m3u8
+
+Zee 24 Ghanta | Bengali News | http://live.balajibroadband.com/jtvimage/24_Ghanta_TV.png | http://live.balajibroadband.com:3500/live/464.m3u8
+
 
 # ==========================================
 #                 Hindi
 # ==========================================
+
+9XM | Music | http://live.balajibroadband.com/jtvimage/9xm.png | http://live.balajibroadband.com:3500/live/587.m3u8
+
+9X Jalwa | Music | http://live.balajibroadband.com/jtvimage/9XJalwa.png | http://live.balajibroadband.com:3500/live/440.m3u8
+
+MTV HD | Music | http://live.balajibroadband.com/jtvimage/MTV_HD_Plus.png | http://live.balajibroadband.com:3500/live/1145.m3u8
+
+B4U Music | Music | http://live.balajibroadband.com/jtvimage/B4U_Music.png | http://live.balajibroadband.com:3500/live/183.m3u8
+
+ZOOM | Music | http://live.balajibroadband.com/jtvimage/Zoom.png | http://live.balajibroadband.com:3500/live/592.m3u8
+
+Music India | Music | http://live.balajibroadband.com/jtvimage/Music_India.png | http://live.balajibroadband.com:3500/live/250.m3u8
+
 
 B4u Music | Music | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_412382642cb04f0ba233cfedca6163c1_goplay_b4u_music.png | https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8
 
@@ -190,6 +253,82 @@ Sony SAB HD | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/ima
 
 Sony Entertainmaint HD | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/05/thumbnails_408aac7163ee7acbd61e1e83e0123527_goplay_thumbnail_copy.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
 
+
+
+
+
+
+
+
+
+Star Plus HD | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Star_Plus_HD.png | http://live.balajibroadband.com:3500/live/1132.m3u8
+
+Colors HD | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/ColorsHD.png | http://live.balajibroadband.com:3500/live/144.m3u8
+
+SET HD | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Sony_HD.png | http://live.balajibroadband.com:3500/live/291.m3u8
+
+Sony SAB HD | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/SonySAB.png | http://live.balajibroadband.com:3500/live/471.m3u8
+
+Star Bharat HD | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Star_Bharat_HD.png | http://live.balajibroadband.com:3500/live/931.m3u8
+
+Sony Pal | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/SonyPAL.png | http://live.balajibroadband.com:3500/live/474.m3u8
+
+Sony Wah | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/SonyWAH.png | http://live.balajibroadband.com:3500/live/1393.m3u8
+
+Colors Rishtey | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/ColorsRishtey.png | http://live.balajibroadband.com:3500/live/279.m3u8
+
+Star Utsav | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Star_Utsav.png | http://live.balajibroadband.com:3500/live/1143.m3u8
+
+EPIC TV | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/EPIC_TV.png | http://live.balajibroadband.com:3500/live/3382.m3u8
+
+Sun Neo HD | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/SUN_Neo.png | http://live.balajibroadband.com:3500/live/3088.m3u8
+
+Shemaroo TV | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Shemaroo_TV.png | http://live.balajibroadband.com:3500/live/1961.m3u8
+
+Shemaroo Umang | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Shemaroo_Umang.png | http://live.balajibroadband.com:3500/live/2078.m3u8
+
+Star Gold HD | Hindi Movies | http://live.balajibroadband.com/jtvimage/Star_Gold_HD.png | http://live.balajibroadband.com:3500/live/156.m3u8
+
+Star Gold 2 HD | Hindi Movies | http://live.balajibroadband.com/jtvimage/Star_Gold_2_HD.png | http://live.balajibroadband.com:3500/live/3096.m3u8
+
+Star Gold Select HD | Hindi Movies | http://live.balajibroadband.com/jtvimage/Star_Gold_Select_HD.png | http://live.balajibroadband.com:3500/live/1113.m3u8
+
+Star Gold Romance | Hindi Movies | http://live.balajibroadband.com/jtvimage/Star_Gold_Romance.png | http://live.balajibroadband.com:3500/live/3097.m3u8
+
+Star Gold Thrills | Hindi Movies | http://live.balajibroadband.com/jtvimage/Star_Gold_Thrills.png | http://live.balajibroadband.com:3500/live/3098.m3u8
+
+Sony Max HD | Hindi Movies | http://live.balajibroadband.com/jtvimage/SonyMAX.png | http://live.balajibroadband.com:3500/live/476.m3u8
+
+Sony MAX2 | Hindi Movies | http://live.balajibroadband.com/jtvimage/SonyMAX2.png | http://live.balajibroadband.com:3500/live/483.m3u8
+
+Colors Cineplex HD | Hindi Movies | http://live.balajibroadband.com/jtvimage/ColorsCineplexHD.png | http://live.balajibroadband.com:3500/live/1477.m3u8
+
+Colors Cineplex Bollywood | Hindi Movies | http://live.balajibroadband.com/jtvimage/ColorsCineplexBollywood.png | http://live.balajibroadband.com:3500/live/1763.m3u8
+
+Colors Cineplex Superhit | Hindi Movies | http://live.balajibroadband.com/jtvimage/ColorsCineplexSuperhit.png | http://live.balajibroadband.com:3500/live/1450.m3u8
+
+B4U Movies | Hindi Movies | http://live.balajibroadband.com/jtvimage/b4u_movies.png | http://live.balajibroadband.com:3500/live/182.m3u8
+
+B4U Kadak | Hindi Movies | http://live.balajibroadband.com/jtvimage/B4U_Kadak.png | http://live.balajibroadband.com:3500/live/1295.m3u8
+
+Star Utsav Movies | Hindi Movies | http://live.balajibroadband.com/jtvimage/Star_Utsav_Movies.png | http://live.balajibroadband.com:3500/live/1136.m3u8
+
+Shemaroo Bollywood | Hindi Movies | http://live.balajibroadband.com/jtvimage/smrbol.png | http://live.balajibroadband.com:3500/live/3075.m3u8
+
+Star Movies HD | English Movies & Entertainment | http://live.balajibroadband.com/jtvimage/Star_Movies_HD.png | http://live.balajibroadband.com:3500/live/1104.m3u8
+
+Star Movies Select HD | English Movies & Entertainment | http://live.balajibroadband.com/jtvimage/Star_Movies_Select_HD.png | http://live.balajibroadband.com:3500/live/1110.m3u8
+
+Movies Now HD | English Movies & Entertainment | http://live.balajibroadband.com/jtvimage/Movies_Now_HD.png | http://live.balajibroadband.com:3500/live/151.m3u8
+
+MN+ HD | English Movies & Entertainment | http://live.balajibroadband.com/jtvimage/MNPLUS.png | http://live.balajibroadband.com:3500/live/477.m3u8
+
+MNX HD | English Movies & Entertainment | http://live.balajibroadband.com/jtvimage/Movies_Now2_HD.png | http://live.balajibroadband.com:3500/live/877.m3u8
+
+Sony Pix HD | English Movies & Entertainment | http://live.balajibroadband.com/jtvimage/SonyPIX.png | http://live.balajibroadband.com:3500/live/762.m3u8
+
+Colors Infinity HD | English Movies & Entertainment | http://live.balajibroadband.com/jtvimage/Colors_Infinity_HD.png | http://live.balajibroadband.com:3500/live/1158.m3u8
+
 Ifilm | Hindi | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_051cb21d4a66fd2d5a8cc36df5fb3c5d_goplay_irib_ifilm.webp | https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8
 
 HBO 2 | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2e95a01c1a6b96b71670420cfd9d8cbc_playmist_hbo_2400x400.jpg | https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
@@ -212,11 +351,73 @@ KBS World | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/
 #                   TEST
 # ==========================================
 
-Moonbug Kids | Kids | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_4be00646d9e8f7a973d43b52166407ff_playmist_moonbug_kids400x400.jpg | https://moonbug-rokuus.amagi.tv/playlist.m3u8
-
 Cartoon Network HD | Kids | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b299095de3e172c50d5aed933c0cde4e_goplay_cn_hd.png | https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
 
 Disney Channel | Kids | https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg | http://sm-monirul.top/@sm_iptv_bd/live.php?id=disney_channels&sm=.m3u8
+
+Cartoon Network HD+ English | Kids | http://live.balajibroadband.com/jtvimage/CNHDEnglish.png | http://live.balajibroadband.com:3500/live/1079.m3u8
+
+Cartoon Network HD+ Hindi | Kids | http://live.balajibroadband.com/jtvimage/CNHDHindi.png | http://live.balajibroadband.com:3500/live/3436.m3u8
+
+Pogo Hindi | Kids | http://live.balajibroadband.com/jtvimage/Pogo_Hindi.png | http://live.balajibroadband.com:3500/live/559.m3u8
+
+Nick HD+ | Kids | http://live.balajibroadband.com/jtvimage/Nick_HD_Plus.png | http://live.balajibroadband.com:3500/live/1226.m3u8
+
+Nick Hindi | Kids | http://live.balajibroadband.com/jtvimage/Nick_Hindi.png | http://live.balajibroadband.com:3500/live/545.m3u8
+
+Nick Junior | Kids | http://live.balajibroadband.com/jtvimage/Nick_Junior.png | http://live.balajibroadband.com:3500/live/544.m3u8
+
+Sonic Hindi | Kids | http://live.balajibroadband.com/jtvimage/sonic_Hindi.png | http://live.balajibroadband.com:3500/live/815.m3u8
+
+Disney Channel | Kids | http://live.balajibroadband.com/jtvimage/Disney_Channel.png | http://live.balajibroadband.com:3500/live/1373.m3u8
+
+Disney Junior | Kids | http://live.balajibroadband.com/jtvimage/Disney_Junior.png | http://live.balajibroadband.com:3500/live/1374.m3u8
+
+Disney International HD | Kids | http://live.balajibroadband.com/jtvimage/Disney_International_HD.png | http://live.balajibroadband.com:3500/live/1375.m3u8
+
+Hungama | Kids | http://live.balajibroadband.com/jtvimage/Hungama.png | http://live.balajibroadband.com:3500/live/1391.m3u8
+
+Super Hungama | Kids | http://live.balajibroadband.com/jtvimage/Super_Hungama.png | http://live.balajibroadband.com:3500/live/1392.m3u8
+
+Sony Yay Hindi | Kids | http://live.balajibroadband.com/jtvimage/SonyYAYHin.png | http://live.balajibroadband.com:3500/live/872.m3u8
+
+Discovery Kids Hindi | Kids | http://live.balajibroadband.com/jtvimage/DiscoveryKidsHin.png | http://live.balajibroadband.com:3500/live/554.m3u8
+
+Duck TV | Kids | http://live.balajibroadband.com/jtvimage/DuckTV.png | http://live.balajibroadband.com:3500/live/3537.m3u8
+
+
+Discovery HD English | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/DiscoveryHDEng.png | http://live.balajibroadband.com:3500/live/463.m3u8
+
+Discovery HD Hindi | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/DiscoveryHDHin.png | http://live.balajibroadband.com:3500/live/3444.m3u8
+
+National Geographic HD | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/National_Geographic_HD.png | http://live.balajibroadband.com:3500/live/1335.m3u8
+
+Nat Geo Wild HD | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/Nat_Geo_Wild_HD.png | http://live.balajibroadband.com:3500/live/1332.m3u8
+
+Animal Planet HD English | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/AnimalPlanetHDEng.png | http://live.balajibroadband.com:3500/live/286.m3u8
+
+Animal Planet HD Hindi | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/AnimalPlanetHDHin.png | http://live.balajibroadband.com:3500/live/3451.m3u8
+
+History TV18 HD | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/History_HD.png | http://live.balajibroadband.com:3500/live/146.m3u8
+
+History TV18 HD Hindi | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/History_18_Hindi.png | http://live.balajibroadband.com:3500/live/578.m3u8
+
+Sony BBC Earth HD English | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/SonyBBCEarthEng.png | http://live.balajibroadband.com:3500/live/852.m3u8
+
+Discovery Science English | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/DiscoveryScienceEng.png | http://live.balajibroadband.com:3500/live/568.m3u8
+
+Discovery Turbo | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/Discovery_Turbo.png | http://live.balajibroadband.com:3500/live/541.m3u8
+
+Investigation Discovery HD English | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/IDHDEnglish.png | http://live.balajibroadband.com:3500/live/3435.m3u8
+
+Investigation Discovery HD Hindi | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/IDHDHindi.png | http://live.balajibroadband.com:3500/live/3434.m3u8
+
+Travelxp HD | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/Travel_XP_HD.png | http://live.balajibroadband.com:3500/live/164.m3u8
+
+TLC HD English | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/TLCHDEnglish.png | http://live.balajibroadband.com:3500/live/479.m3u8
+
+Food Food | Infotainment & Lifestyle | http://live.balajibroadband.com/jtvimage/Food_Food.png | http://live.balajibroadband.com:3500/live/561.m3u8
+
 
 TLC HD | English | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg | https://tvsen3.aynaott.com/EJagkNL2/index.m3u8
 
@@ -291,3 +492,13 @@ ge TV | Sports | https://i.ibb.co/WGXHDnF/logo-ge-fast.png | https://tvsen5.ayna
 Cricket Gold | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg | https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 
 TNT Sport 1 | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_4af9a282522f487a6ed41692f99baad6_playmist_tnt_sports_1400x400.jpg | https://tvsen5.aynaott.com/asdfadsf/index.m3u8
+
+Sony Ten 1 HD | Sports | http://live.balajibroadband.com/jtvimage/Ten_HD.png | http://live.balajibroadband.com:3500/live/162.m3u8
+
+Sony Ten 2 HD | Sports | http://live.balajibroadband.com/jtvimage/Ten2_HD.png | http://live.balajibroadband.com:3500/live/891.m3u8
+
+Sony Ten 3 HD Hindi | Sports | http://live.balajibroadband.com/jtvimage/Ten3_HD.png | http://live.balajibroadband.com:3500/live/892.m3u8
+
+Sony Ten 5 HD | Sports | http://live.balajibroadband.com/jtvimage/Six_HD.png | http://live.balajibroadband.com:3500/live/155.m3u8
+
+Eurosport HD | Sports | http://live.balajibroadband.com/jtvimage/Dsports_HD.png | http://live.balajibroadband.com:3500/live/875.m3u8
