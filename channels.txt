@@ -197,7 +197,6 @@ Hum TV (S1) | Entertainment | https://web.aynaott.com/storage/019dd92f-107c-7056
 Hum TV (S2) | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_e06d0f8c28fe786e08af5fef0401be0d_goplay_1765932.png | https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
 iFilm | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_051cb21d4a66fd2d5a8cc36df5fb3c5d_goplay_irib_ifilm.webp | https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8
 KBS World | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_2451ada72fcf1bd5a847a83c3a3ae860_goplay_thumbnail_1.png | https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
-Lotus Macau | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b14212708a6487d774cad15c8bfcfeb5_goplay_lotus_macau.png | https://drk6xq0vhn.m3u8
 
 # ==========================================
 #                   KIDS
