@@ -1,7 +1,7 @@
 #EXTM3U
 # Developer: Farabi Ahmed Shakil
-# Last Update: 09-Dec-2026 01:05 PM
-# Total Channels: 233
+# Last Update: 09-Dec-2026 01:20 PM
+# Total Channels: 232
 
 #EXTINF:-1 tvg-logo="https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp" group-title="Promo",Farabi TV
 https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/Person_creating_branding_video_1080p_20261012145302.mp4
@@ -482,9 +482,6 @@ https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8
 
 #EXTINF:-1 tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_2451ada72fcf1bd5a847a83c3a3ae860_goplay_thumbnail_1.png" group-title="Entertainment",KBS World
 https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
-
-#EXTINF:-1 tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b14212708a6487d774cad15c8bfcfeb5_goplay_lotus_macau.png" group-title="Entertainment",Lotus Macau
-https://drk6xq0vhn.m3u8
 
 #EXTINF:-1 tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b299095de3e172c50d5aed933c0cde4e_goplay_cn_hd.png" group-title="Kids",Cartoon Network HD
 https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
