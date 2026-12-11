@@ -78,14 +78,13 @@ Aakash Aath | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Aakaash_
 ABP Ananda | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/ABP_Ananda.png | http://live.balajibroadband.com:3500/live/672.m3u8
 Cine Jomjomat | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Cine_Jomjomat.png | http://live.balajibroadband.com:3500/live/3518.m3u8
 Colors Bangla Cinema | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Colors_Bangla_Cinema.png | http://live.balajibroadband.com:3500/live/1657.m3u8
-Colors Bangla HD (S1) | Kolkata Bangla | https://i.postimg.cc/3w6F5VZ5/20240822-231514.png | https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/2500.m3u8
-Colors Bangla HD (S2) | Kolkata Bangla | https://i.postimg.cc/3w6F5VZ5/20240822-231514.png | http://live.balajibroadband.com:3500/live/756.m3u8
+Colors Bangla HD | Kolkata Bangla | https://i.postimg.cc/3w6F5VZ5/20240822-231514.png | http://live.balajibroadband.com:3500/live/756.m3u8
 DD Bangla | Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_9cd5e0424aa0759556a829aa36fd4121_playmist_dd_bangla400x400.jpg | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
 Dhoom Music Bangla | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Dhoom_Music_Bangla.png | http://live.balajibroadband.com:3500/live/3006.m3u8
 Discovery Bengali | Kolkata Bangla | https://assets-prod.services.toffeelive.com/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp | http://live.balajibroadband.com:3500/live/573.m3u8
 Discovery HD Bengali | Kolkata Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png | http://live.balajibroadband.com:3500/live/3428.m3u8
 Enterr10 Bangla | Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_fc0d1242765efd4c1494fbfe4ff65c7a_playmist_enter_10_bangla400x400.jpg | https://live-bangla.akamaized.net/liveabr/playlist.m3u8
-Friends TV | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Friends_TV.png | http://live.balajibroadband.com:3500/live/2354.m3u8
+
 Jalsha Movies HD (S1) | Kolkata Bangla | https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png | https://iptvlive-beta.vercel.app/jalsha-movies/index.m3u8
 Jalsha Movies HD (S2) | Kolkata Bangla | https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png | http://live.balajibroadband.com:3500/live/457.m3u8
 # Jalsha Movies HD (S3) | Kolkata Bangla | https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png | https://cricbuzz.zibobdixserver.top/JALSHA_TATA/index.m3u8
