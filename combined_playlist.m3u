@@ -1,7 +1,7 @@
 #EXTM3U
 # Developer: Farabi Ahmed Shakil
-# Last Update: 09-Dec-2026 01:42 PM
-# Total Channels: 232
+# Last Update: 11-Dec-2026 08:42 AM
+# Total Channels: 230
 
 #EXTINF:-1 tvg-logo="https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp" group-title="Promo",Farabi TV
 https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/Person_creating_branding_video_1080p_20261012145302.mp4
@@ -192,10 +192,7 @@ http://live.balajibroadband.com:3500/live/3518.m3u8
 #EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Colors_Bangla_Cinema.png" group-title="Kolkata Bangla",Colors Bangla Cinema
 http://live.balajibroadband.com:3500/live/1657.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3w6F5VZ5/20240822-231514.png" group-title="Kolkata Bangla",Colors Bangla HD (S1)
-https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/2500.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3w6F5VZ5/20240822-231514.png" group-title="Kolkata Bangla",Colors Bangla HD (S2)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3w6F5VZ5/20240822-231514.png" group-title="Kolkata Bangla",Colors Bangla HD
 http://live.balajibroadband.com:3500/live/756.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_9cd5e0424aa0759556a829aa36fd4121_playmist_dd_bangla400x400.jpg" group-title="Kolkata Bangla",DD Bangla
@@ -212,9 +209,6 @@ http://live.balajibroadband.com:3500/live/3428.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_fc0d1242765efd4c1494fbfe4ff65c7a_playmist_enter_10_bangla400x400.jpg" group-title="Kolkata Bangla",Enterr10 Bangla
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://live.balajibroadband.com/jtvimage/Friends_TV.png" group-title="Kolkata Bangla",Friends TV
-http://live.balajibroadband.com:3500/live/2354.m3u8
 
 #EXTINF:-1 tvg-logo="https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png" group-title="Kolkata Bangla",Jalsha Movies HD (S1)
 https://iptvlive-beta.vercel.app/jalsha-movies/index.m3u8
