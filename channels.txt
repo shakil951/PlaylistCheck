@@ -10,6 +10,7 @@ Ananda TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e52
 Asian TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png | https://tvsen6.aynaott.com/pKb5kxftjhdfhxdfh/index.m3u8
 Asian TV (S2) | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_76232b33acf48c015f1aecf7ee823b15_goplay_asian_tv_changed.png | https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
 ATN Bangla | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_4ff2f8e87d71747b70ab273686c9df9a_playmist_atn_bangla_400x400.jpg | https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8
+ATN Bangla UK | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-bangla-uk.png | https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
 ATN News | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c788f2e0bc6f83a4fdde6022843368a_playmist_atn_news_400x400.jpg | https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
 Bangla TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8fd7517559098b744a0595d094228d8d_playmist_bangla_tv_400x400.jpg | https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 Bangla TV (S2) | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_59436f12f311b2604377b053404dec39_goplay_bangla_tv.png | https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
@@ -17,19 +18,28 @@ Banglavision | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-
 Bijoy TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82c9c8c5aa07c6b94a62cf2ffbe21375_playmist_bijoy_tv_400x400.jpg | https://tvsen6.aynaott.com/N8Xfbsdhsdhsdhb/index.m3u8
 Bijoy TV (S2) | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_9e8659752403fc02569b1498da0a6dc9_goplay_bijoy_tv.png | https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
 Bijoy TV (S3) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82c9c8c5aa07c6b94a62cf2ffbe21375_playmist_bijoy_tv_400x400.jpg | https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv_720/index.m3u8
-Boishakhi TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8a69251df11b66c4e85e7a2fe6d89286_playmist_boishakhi_tv_400x400.jpg | https://tvsen6.aynaott.com/cvnhkyoetRtWZM57/index.m3u8
+Boishakhi TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8a69251df11b66c4e85e7a2fe6d89286_playmist_boishakhi_tv_400x400.jpg | https://tvsen6.aynaott.com/cvnhkyoetRtWZM57/index.m3u8
+Boishakhi TV (S2) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/boishakhi-tv.png | https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 BTV Chattogram | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/0cff8323fa888ccb69dde38a6880f150.jpg | https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 BTV National HD | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/84c7f041c86c63b9acc2df8762b2935b.jpg | https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 # Channel 1 HD | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_3d9200857004e4c889256ff6a962dc83_goplay_czanel_oozaner_logo.png | https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_1&sm=.m3u8
 Channel 9 (S1) | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_42c7bce47c64da73636596cb922d4ff3_goplay_channel_9.png | https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
 Channel 9 (S2) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0f3afa480f77dd7d97d49b449a05f3fa_playmist_channel_9_400x400.jpg | https://drk6xq0vhn.gpcdn.net/hls/channel_9_720/index.m3u8
+Channel 9 (S3) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-9.png | https://nkafmbewiff.gpcdn.net/tile_7/1080p.m3u8
 Channel 24 | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_434a11def0d35c6d5f3e170b2e7fdaef_goplay_logo_of_channel_24_bangladeshsvg.png | https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
 # Channel 52 | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-26/images_9b7bab426198d5e39dea4b494cad717b_playmist_channel52.jpg | https://tvsen6.aynaott.com/channel52/index.m3u8
-Channel i | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-01/images_99c9ba1977777337bdc037f79ed921ea_playmist_channel_i_400x400.jpg | https://tvsen6.aynaott.com/FNHpYdrthsdrthshhh/index.m3u8
-Channel S | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_2d79e97cb63739feda3a7b5390cecc36_goplay_channel_s_bangladesh_logo.png | https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
+Channel i (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-01/images_99c9ba1977777337bdc037f79ed921ea_playmist_channel_i_400x400.jpg | https://tvsen6.aynaott.com/FNHpYdrthsdrthshhh/index.m3u8
+Channel i (S2) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-i.png | https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
+Channel i (S3) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-i.png | https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8
+Channel S (S1) | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_2d79e97cb63739feda3a7b5390cecc36_goplay_channel_s_bangladesh_logo.png | https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
+Channel S (S2) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-s-bangladesh.png | https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8
+Channel S UK | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-s-uk.png | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8
 DBC News | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_f38ba3f3f90338a11e3004e52cf804af_playmist_dbc_news_400x400.jpg | https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8
-Deepto TV | Bangla | https://i.imgur.com/F62GUqS.png | https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
+Deepto TV (S1) | Bangla | https://i.imgur.com/F62GUqS.png | https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
+Deepto TV (S2) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_ebcb173e194bfeede20303e348b80999_playmist_deepto_tv_400x400.jpg | https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
+Deepto TV (S3) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_ebcb173e194bfeede20303e348b80999_playmist_deepto_tv_400x400.jpg | https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 Desh TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_c852d6eba40e680a258e9e18aff2d9f2_playmist_desh_tv_400x400.jpg | https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
+Deshe Bideshe | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/deshe-bideshe.png | https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 Drama 24 | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/30554e50000b538aef52a9181052af56.jpg | https://vods2.aynaott.com/gseriesDrama/index.m3u8
 Ekattor TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg | https://tvsen6.aynaott.com/EWDrV5Qskaeryhajhjhjh/index.m3u8
 Ekattor TV (S2) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg | https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
@@ -38,89 +48,145 @@ Ekushey TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5
 Gazi TV HD | Bangla | https://i.imgur.com/2Lzhiq6.png | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 Global TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg | https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 Global TV (S2) | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_d0735772a6e1b08fdea02d331e5449f1_goplay_global_tv_hd.png | https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
-Independent TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a16607ae021b9ae68a7c7da96ef08520_goplay_independent_tv.png | https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
+Independent TV (S1) | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a16607ae021b9ae68a7c7da96ef08520_goplay_independent_tv.png | https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
+Independent TV (S2) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d7df8a2523be6a1fc0c54ddafc046dc2_playmist_independent_400x400.jpg | https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
+iON TV UK | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ion-tv-uk.png | https://app.ncare.live/live-orgin/iontvuk.stream/playlist.m3u8
+Jago News 24 | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jago-news-24.png | https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
 Jamuna TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4be60fcb499d59949c222f746ece58f4_playmist_jamuna_tv_400x400.jpg | https://tvsen6.aynaott.com/KGdZEdA7qzsdtjusdrjhadjhdh/index.m3u8
 Jamuna TV (S2) | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0eb593da126b3f5586b07523213cada9_goplay_jamuna_tv_logosvg.webp | https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 Jamuna TV (S3) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4be60fcb499d59949c222f746ece58f4_playmist_jamuna_tv_400x400.jpg | https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv_720/index.m3u8
 Maasranga TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_9a9da509523ff5fa2e65e262fe3d0125_playmist_maasranga_tv_400x400.jpg | https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8
 Maasranga TV (S2) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_9a9da509523ff5fa2e65e262fe3d0125_playmist_maasranga_tv_400x400.jpg | https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8
+Maasranga TV (S3) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/maasranga-tv.png | https://mtv.sunplex.live/MAASRANGA/index.m3u8
 Mohona TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1c2c83a36e990c46964ce6ef25528d84_playmist_mohona_tv400x400.jpg | https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
 Mohona TV (S2) | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_a05838feeaf2e8a3fcb97ccdbed08135_goplay_mohona_tv_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
 Movie Bangla | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_3e8f47cddd77211f31f2bbff01514abf_goplay_moviebanglatv_logo_2.png | https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8
-My TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_6131ede1b10602da29f1271fff0cda77_playmist_my_tv_400x400.jpg | https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
+My TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_6131ede1b10602da29f1271fff0cda77_playmist_my_tv_400x400.jpg | https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
+My TV (S2) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/my-tv.png | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
 Nagorik TV | Bangla | https://i.imgur.com/2cpHJKq.png | https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
 News24 | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a401495935874d01a5dcd992c40c3a2d_playmist_news24.png | https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8
 Nexus TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_7e6104384dddd36f39e1a27fe61059_playmist_nexus_tv_400x400.jpg | https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8
 Nexus TV (S2) | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_484e415f29a96429ceb5caab40bc6e64_goplay_nexus_tv_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
-NTV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg | https://tvsen5.aynaott.com/xV4jEfdbtundrhurntd/index.m3u8
+NTV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg | https://tvsen5.aynaott.com/xV4jEfdbtundrhurntd/index.m3u8
+NTV (S2) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ntv.png | https://tvsen5.aynaott.com/JHPxHAWonztVucyc4GzF/index.m3u8
 NTV Europe | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_7eb39c04f7cf7ab782e6324c484d93e5_playmist_ntv_europe_400x400.jpg | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
 Rajdhani TV | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/02/18/images_1fedf13c4c31fe5b775188e77be9320d_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
-RTV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d6c5ece652161d2d88ed547f00343687_playmist_rtv_400x400.jpg | https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
+RTV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d6c5ece652161d2d88ed547f00343687_playmist_rtv_400x400.jpg | https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
+RTV (S2) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/verified-rtv-bangladesh-720p-6421f55b0f.png | https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
+RTV (S3) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/verified-rtv-bangladesh-720p-6421f55b0f.png | https://tvsen6.aynaott.com/rtv/index.m3u8
 SA TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b6f2363fef23e117f9a13b7c185ce26c_playmist_satv.png | https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8
 SA TV (S2) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b6f2363fef23e117f9a13b7c185ce26c_playmist_satv.png | https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
+Somoy TV (S1) | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-06/images_9ba1cf96ea84cab5ce889111a44e7981_playmist_somoy_news_tv400x400.jpg | https://tvsen6.aynaott.com/4Xcqdofghuighhufge/index.m3u8
+Somoy TV (S2) | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/somoy-tv.png | https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8
 Star News HD | Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_df889b49845ef87c5da84d2eb1d7e020_goplay_thumbnail.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
-# Thikana TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg | https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
+Thikana TV | Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg | https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
+Time Television | Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/time-television.png | https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8
 
 # ==========================================
 #                 RELIGIOUS
 # ==========================================
-# Deen TV | Religious | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_61c8b190119b0d1adbfde37c4b521043_playmist_deen_tv_400x400.jpg | https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
-Iqra Bangla | Religious | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_1e415d048ff6a503320fe9e8cb703345_playmist_iqra_bangla_tv_400x400.jpg | https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8
+Deen TV (S1) | Religious | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_61c8b190119b0d1adbfde37c4b521043_playmist_deen_tv_400x400.jpg | https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
+Deen TV (S2) | Religious | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/deen-tv-576p.png | https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
+Eman Channel (S1) | Religious | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2b834d3ec5f27714e6bee18647528e0a_playmist_eman_channel_400x400.jpg | https://tvsen3.aynaott.com/WHy6ffXz/index.m3u8
+Eman Channel (S2) | Religious | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/eman-tv-482a6c2567.png | https://cd198.anystream.uk:9092/web/emnhdweb/chunks.m3u8
+Huda TV | Religious | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/hudatv.png | https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
+Iqra Bangla (S1) | Religious | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_1e415d048ff6a503320fe9e8cb703345_playmist_iqra_bangla_tv_400x400.jpg | https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8
+Iqra Bangla (S2) | Religious | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/iqra-bangla.png | https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8
+Islam TV | Religious | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_bf2a332556cb4c5da9861e7b981aac1d_playmist_islam.jpg | https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
 Islamic TV | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_9153c795d2b51244806746e3f2bea9b2_goplay_new_logo.png | https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8
+Madani Channel Bangla | Religious | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/madani-channel-bangla.png | https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 Madani TV | Religious | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b8b896039b6eb685a11aab0b7b4a33d3_playmist_madani_tv_400x400.jpg | https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
-Saudi Quran | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c8c671768617f611928fc6370678eeab_goplay_kna_alkran_alkrymsvg.png | https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8
+Makkah TV | Religious | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/makkah-tv.png | https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
+Peace TV Bangla | Religious | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/peace-tv-bangla.png | https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
+Peace TV English | Religious | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/peace-tv-english.png | https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v4a1/mono.m3u8
+Peace TV Urdu | Religious | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/peace-tv-urdu.png | https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/tracks-v4a1/mono.m3u8
+Saudi Quran (S1) | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c8c671768617f611928fc6370678eeab_goplay_kna_alkran_alkrymsvg.png | https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8
+Saudi Quran (S2) | Religious | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/quran.png | https://vodzong.mjunoon.tv:8087/streamtest/SaudiQuran-142/playlist.m3u8
 Saudi Sunnah | Religious | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_fa345add92998f7f3b470b7e553d0e80_goplay_saudi_sunnah_tv_2009.webp | https://drk6xq0vhn.gpcdn.net/hls/saudi_sunnah.m3u8
 
 # ==========================================
 #               KOLKATA BANGLA
 # ==========================================
 # Aakash Aath | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Aakaash_bangla.png | http://live.balajibroadband.com:3500/live/698.m3u8
+Aakash Aath (S1) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/aakaash-aath.png | https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/index.m3u8
+Aakash Aath (S2) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/aakaash-aath.png | https://cdn.pishow.tv/ott/live/969/master.m3u8
 # ABP Ananda | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/ABP_Ananda.png | http://live.balajibroadband.com:3500/live/672.m3u8
 # Cine Jomjomat | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Cine_Jomjomat.png | http://live.balajibroadband.com:3500/live/3518.m3u8
 # Colors Bangla Cinema | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Colors_Bangla_Cinema.png | http://live.balajibroadband.com:3500/live/1657.m3u8
 # Colors Bangla HD | Kolkata Bangla | https://i.postimg.cc/3w6F5VZ5/20240822-231514.png | http://live.balajibroadband.com:3500/live/756.m3u8
 DD Bangla | Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_9cd5e0424aa0759556a829aa36fd4121_playmist_dd_bangla400x400.jpg | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
 # Dhoom Music Bangla | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Dhoom_Music_Bangla.png | http://live.balajibroadband.com:3500/live/3006.m3u8
+Dhoom Music Bangla (S1) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dhoom-music-576p-ba62bd030a.png | https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8
+Dhoom Music Bangla (S2) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dhoom-music-576p-ba62bd030a.png | https://cdn.pishow.tv/ott/live/1456/master.m3u8
 # Discovery Bengali | Kolkata Bangla | https://assets-prod.services.toffeelive.com/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp | http://live.balajibroadband.com:3500/live/573.m3u8
 # Discovery HD Bengali | Kolkata Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png | http://live.balajibroadband.com:3500/live/3428.m3u8
-Enterr10 Bangla | Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_fc0d1242765efd4c1494fbfe4ff65c7a_playmist_enter_10_bangla400x400.jpg | https://live-bangla.akamaized.net/liveabr/playlist.m3u8
-
+Enterr10 Bangla (S1) | Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_fc0d1242765efd4c1494fbfe4ff65c7a_playmist_enter_10_bangla400x400.jpg | https://live-bangla.akamaized.net/liveabr/playlist.m3u8
+Enterr10 Bangla (S2) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/enter10-bangla.png | https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
 Jalsha Movies HD (S1) | Kolkata Bangla | https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png | https://iptvlive-beta.vercel.app/jalsha-movies/index.m3u8
 # Jalsha Movies HD (S2) | Kolkata Bangla | https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png | http://live.balajibroadband.com:3500/live/457.m3u8
 # Jalsha Movies HD (S3) | Kolkata Bangla | https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png | https://cricbuzz.zibobdixserver.top/JALSHA_TATA/index.m3u8
+Khushboo Bangla | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/khushboo-bangla.png | https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
 Kolkata TV | Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg | https://tvsen6.aynaott.com/kolkatatv/index.m3u8
 # Maya TV | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Maya_Tv.png | http://live.balajibroadband.com:3500/live/3008.m3u8
 # Mon TV Bangla | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Mon_TV_Bangla.png | http://live.balajibroadband.com:3500/live/3298.m3u8
 # Nick Bangla | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Nick_Bangla.png | http://live.balajibroadband.com:3500/live/1341.m3u8
 # R Plus Gold | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/RPlusGold.png | http://live.balajibroadband.com:3500/live/3538.m3u8
+R Plus Gold (S1) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/r-plus-gold.png | https://cdn.pishow.tv/ott/live/1231/master.m3u8
+R Plus Gold (S2) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/r-plus-gold.png | https://stream.ottlive.co.in/rplusgold/index.m3u8
 # Rongeen TV | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Rongeen_TV.png | http://live.balajibroadband.com:3500/live/1667.m3u8
+Rongeen TV (S1) | Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_7aa9bc44972d65d5a8c822d3927652f7_playmist_rongeen_tv_400x400.jpg | https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
+Rongeen TV (S2) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rongeen-tv.png | https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8
 # Rupashi Bangla | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Rupashi_Bangla.png | http://live.balajibroadband.com:3500/live/3005.m3u8
+Rupashi Bangla (S1) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ruposhi-bangla.png | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8
+Rupashi Bangla (S2) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ruposhi-bangla.png | https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
+Sananda | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sananda-64faf3c524.png | https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8
 # Sangeet Bangla | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Sangeet_Bangla.png | http://live.balajibroadband.com:3500/live/740.m3u8
+Sangeet Bangla (S1) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-bangla.png | https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
+Sangeet Bangla (S2) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-bangla.png | https://cdn.pishow.tv/ott/live/1143/master.m3u8
 # Sonic Bangla | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Sonic_Bangla.png | http://live.balajibroadband.com:3500/live/1345.m3u8
 Sony Aath (S1) | Kolkata Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_6256cf08603c88eeede97c20d3daae16_goplay_sony_aath.png | https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
 # Sony Aath (S2) | Kolkata Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_6256cf08603c88eeede97c20d3daae16_goplay_sony_aath.png | http://live.balajibroadband.com:3500/live/697.m3u8
 Star Jalsha HD (S1) | Kolkata Bangla | https://raw.githubusercontent.com/shamimpipon/ROAR/main/Star%20Jalsha.png | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
+Star Jalsha HD (S2) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-jalsha.png | https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
 # Star Jalsha HD (S2) | Kolkata Bangla | https://raw.githubusercontent.com/shamimpipon/ROAR/main/Star%20Jalsha.png | http://live.balajibroadband.com:3500/live/317.m3u8
 # Star Jalsha HD (S3) | Kolkata Bangla | https://raw.githubusercontent.com/shamimpipon/ROAR/main/Star%20Jalsha.png | https://cricbuzz.zibobdixserver.top/STAR_JALSHA_TATA/index.m3u8
 # Sun Bangla | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/Sun_Bangla.png | http://live.balajibroadband.com:3500/live/1669.m3u8
+Tara TV | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/tara-tv.png | https://legitpro.co.in/taratv/taratv/index.m3u8
 TV9 Bangla | Kolkata Bangla | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c08302f7fbe506a998e74c89fcf08ac_playmist_tv9_bangla_400x400.jpg | https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 # ZB Cartoon | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/zbcatun.png | http://live.balajibroadband.com:3500/live/3321.m3u8
+ZB Cartoon | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zb-cartoon.png | https://server.zillarbarta.com/zbcatun/video.m3u8
 # ZB Cinema | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/ZBCINEMA.png | http://live.balajibroadband.com:3500/live/3322.m3u8
+ZB Cinema | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zb-cinema.png | https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 # ZB Music | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/zbmusic.png | http://live.balajibroadband.com:3500/live/3319.m3u8
+ZB Music | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zb-music.png | https://server.zillarbarta.com/zbmusic/index.m3u8
 # Zee 24 Ghanta | Kolkata Bangla | http://live.balajibroadband.com/jtvimage/24_Ghanta_TV.png | http://live.balajibroadband.com:3500/live/464.m3u8
 Zee Bangla (S1) | Kolkata Bangla | https://static.wikia.nocookie.net/etv-gspn-bangla/images/b/b1/Zee_Bangla_English_Int%27l_%282017%29.png | https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
 Zee Bangla (S2) | Kolkata Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_490166c66a4c6e6f960157aa423297cb_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8
+Zee Bangla (S3) | Kolkata Bangla | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-bangla.png | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 Zee Bangla Cinema | Kolkata Bangla | https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_406462665185fb4f78c60b6471039b04_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
 
 # ==========================================
 #            HINDI ENTERTAINMENT
 # ==========================================
-&TV HD | Hindi Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c8c8363d40c03860dd54ec8ce5dfe7d2_goplay_tv_2025svg.png | https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8
+&TV HD (S1) | Hindi Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c8c8363d40c03860dd54ec8ce5dfe7d2_goplay_tv_2025svg.png | https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8
+&TV HD (S2) | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/tv.png | https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 # Colors HD | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/ColorsHD.png | http://live.balajibroadband.com:3500/live/144.m3u8
+Colors HD | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-3cfc323d7c.png | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
 # Colors Rishtey | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/ColorsRishtey.png | http://live.balajibroadband.com:3500/live/279.m3u8
+Colors Rishtey | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-rishtey.png | https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
+Dangal (S1) | Hindi Entertainment | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_98667878f9c1b3ec731feece5946b50b_playmist_dangal_400x400.jpg | https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8
+Dangal (S2) | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal.png | https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+Dangal 2 | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal-2.png | https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
 # EPIC TV | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/EPIC_TV.png | http://live.balajibroadband.com:3500/live/3382.m3u8
+EPIC TV | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-bharat.png | https://epiconvh.akamaized.net/live/nazara/master.m3u8
+Manoranjan TV (S1) | Hindi Entertainment | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_d546efbebdcf2327bea4479cca130908_playmist_manoranjan_tv_400x400.jpg | https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8
+Manoranjan TV (S2) | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-tv.png | https://fta.ektv.in/live/23/master.m3u8
 # Shemaroo TV | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Shemaroo_TV.png | http://live.balajibroadband.com:3500/live/1961.m3u8
+Shemaroo TV (S1) | Hindi Entertainment | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_73a0972a8bf15d3ec6bc07601297c4db_playmist_shemaroo_umang_400x400.jpg | https://tvsen3.aynaott.com/27jCLCUX/index.m3u8
+Shemaroo TV (S2) | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-tv.png | https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
 # Shemaroo Umang | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Shemaroo_Umang.png | http://live.balajibroadband.com:3500/live/2078.m3u8
+Shemaroo Umang (S1) | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-umang.png | https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8
+Shemaroo Umang (S2) | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-umang.png | https://fta.ektv.in/live/258/master.m3u8
 Sony Entertainment Television HD (S1) | Hindi Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/05/thumbnails_408aac7163ee7acbd61e1e83e0123527_goplay_thumbnail_copy.jpg | https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
 # Sony Entertainment Television HD (S2) | Hindi Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/05/thumbnails_408aac7163ee7acbd61e1e83e0123527_goplay_thumbnail_copy.jpg | http://live.balajibroadband.com:3500/live/291.m3u8
 # Sony Pal | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/SonyPAL.png | http://live.balajibroadband.com:3500/live/474.m3u8
@@ -128,22 +194,40 @@ Sony SAB HD (S1) | Hindi Entertainment | https://6rgfinyqha.gpcdn.net/uploads/im
 # Sony SAB HD (S2) | Hindi Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_c5e3559930815055197d5346fa49fbbf_goplay_thumbnail.jpg | http://live.balajibroadband.com:3500/live/471.m3u8
 # Sony Wah | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/SonyWAH.png | http://live.balajibroadband.com:3500/live/1393.m3u8
 # Star Bharat HD | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Star_Bharat_HD.png | http://live.balajibroadband.com:3500/live/931.m3u8
+Star Bharat HD | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-bharat.png | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
 # Star Plus HD | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Star_Plus_HD.png | http://live.balajibroadband.com:3500/live/1132.m3u8
+Star Plus HD (S1) | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-star-plus-166000bdde.png | https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
+Star Plus HD (S2) | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/utsav-plus-1064f9a62af67a9e2e5e.png | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
 # Star Utsav | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/Star_Utsav.png | http://live.balajibroadband.com:3500/live/1143.m3u8
 # Sun Neo HD | Hindi Entertainment | http://live.balajibroadband.com/jtvimage/SUN_Neo.png | http://live.balajibroadband.com:3500/live/3088.m3u8
 Zee Anmol | Hindi Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_91e5c02f768a89fd2261c4863ff3667b_goplay_1f05eec6_0454_4932_b8b5_4fc57f1ad78d.png | https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
-Zee TV HD | Hindi Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_3de6884775556b76a0b53b487f2c2f2a_goplay_zee_tv_2025.png | https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
+Zee TV HD (S1) | Hindi Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_3de6884775556b76a0b53b487f2c2f2a_goplay_zee_tv_2025.png | https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
+Zee TV HD (S2) | Hindi Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-zee-tv-b659c984ad.png | https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
 
 # ==========================================
 #               HINDI MOVIES
 # ==========================================
 & Pictures HD | Hindi Movies | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c94b5f83043674fcdf5a635173a20c50_goplay_pictures_2025.png | https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8
 # B4U Kadak | Hindi Movies | http://live.balajibroadband.com/jtvimage/B4U_Kadak.png | http://live.balajibroadband.com:3500/live/1295.m3u8
+B4U Kadak (S1) | Hindi Movies | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_4398175b0b608f28ed92652c90450a2f_playmist_b4u_music_400x400.jpg | https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8
+B4U Kadak (S2) | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-kadak.png | https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
 B4U Movies (S1) | Hindi Movies | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_cff5bacfcff1a3652523af1bf377c3d4_goplay_b4u_movies_apac.png | https://drk6xq0vhn.gpcdn.net/hls/b4u_movies.m3u8
+B4U Movies (S2) | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-movies.png | https://cdn.pishow.tv/ott/live/419/master.m3u8
 # B4U Movies (S2) | Hindi Movies | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_cff5bacfcff1a3652523af1bf377c3d4_goplay_b4u_movies_apac.png | http://live.balajibroadband.com:3500/live/182.m3u8
 # Colors Cineplex Bollywood | Hindi Movies | http://live.balajibroadband.com/jtvimage/ColorsCineplexBollywood.png | http://live.balajibroadband.com:3500/live/1763.m3u8
 # Colors Cineplex HD | Hindi Movies | http://live.balajibroadband.com/jtvimage/ColorsCineplexHD.png | http://live.balajibroadband.com:3500/live/1477.m3u8
+Colors Cineplex HD (S1) | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-cineplex.png | https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
+Colors Cineplex HD (S2) | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-cineplex.png | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
 # Colors Cineplex Superhits | Hindi Movies | http://live.balajibroadband.com/jtvimage/ColorsCineplexSuperhit.png | http://live.balajibroadband.com:3500/live/1450.m3u8
+Dhinchaak | Hindi Movies | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_a7fe328956ad0b1e64e29ca727c1159c_playmist_dhinchaak_400x400.jpg | https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
+Goldmines (S1) | Hindi Movies | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_f102735d68ece1e00316c6187b9ad340_playmist_goldmines_400x400.jpg | https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
+Goldmines (S2) | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines.png | https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
+Goldmines Bollywood (S1) | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-bollywood.png | https://tvsen6.aynaott.com/55xNrLdf/index.m3u8
+Goldmines Bollywood (S2) | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-bollywood.png | https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/index.m3u8
+Goldmines Movies (S1) | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-movies.png | https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8
+Goldmines Movies (S2) | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-movies.png | https://cdn.pishow.tv/ott/live/1461/master.m3u8
+Hindi Movie Classic 24 | Hindi Movies | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_af0da7926606216768d48d2189e3e12c_playmist_hindi_movie_classic_24.jpg | https://vods2.aynaott.com/hindimovies/index.m3u8
+Manoranjan Movies | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-movies-576p-96091e62b1.png | https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8
 # Shemaroo Bollywood | Hindi Movies | http://live.balajibroadband.com/jtvimage/smrbol.png | http://live.balajibroadband.com:3500/live/3075.m3u8
 Sony MAX | Hindi Movies | https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_e32e56760c9238d54c4d083eba29bbd9_goplay_thumbnail.jpg | https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8
 Sony MAX 2 (S1) | Hindi Movies | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a44175bbeaf80906baf0af347ddfdf45_goplay_sony_max_2.png | https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
@@ -157,24 +241,47 @@ Sony MAX HD (S1) | Hindi Movies | https://6rgfinyqha.gpcdn.net/uploads/images/20
 # Star Gold Thrills | Hindi Movies | http://live.balajibroadband.com/jtvimage/Star_Gold_Thrills.png | http://live.balajibroadband.com:3500/live/3098.m3u8
 # Star Utsav Movies | Hindi Movies | http://live.balajibroadband.com/jtvimage/Star_Utsav_Movies.png | http://live.balajibroadband.com:3500/live/1136.m3u8
 Zee Action | Hindi Movies | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_5926bf808102e1229a5ca88eef70f851_goplay_zee_action_2025svg.webp | https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8
-Zee Cinema HD | Hindi Movies | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_008c9c1d3cb1877558402e77186779ca_goplay_1920x1080listb0707389e11d47edb651c329f76a0755.webp | https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8
+Zee Cinema HD (S1) | Hindi Movies | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_008c9c1d3cb1877558402e77186779ca_goplay_1920x1080listb0707389e11d47edb651c329f76a0755.webp | https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8
+Zee Cinema HD (S2) | Hindi Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-cinema.png | https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 
 # ==========================================
 #                   MUSIC
 # ==========================================
 # 9X Jalwa | Music | http://live.balajibroadband.com/jtvimage/9XJalwa.png | http://live.balajibroadband.com:3500/live/440.m3u8
+9X Jalwa (S1) | Music | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_320caef1d7d4c16d902ae73584767638_playmist_9x_jalwa_400x400.jpg | https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8
+9X Jalwa (S2) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jalwa.png | https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
+9X Jhakaas (S1) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9x-jhakaas.png | https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
+9X Jhakaas (S2) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9x-jhakaas.png | https://cdn.pishow.tv/ott/live/6/master.m3u8
+9X Tashan (S1) | Music | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_4a5a35509a848a2c3da5b213baff54b0_playmist_9x_tashan_400x400.jpg | https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
+9X Tashan (S2) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9x-tashan.png | https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8
 # 9XM | Music | http://live.balajibroadband.com/jtvimage/9xm.png | http://live.balajibroadband.com:3500/live/587.m3u8
+9XM (S1) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9xm.png | https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8
+9XM (S2) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9xm.png | https://streams.tangotv.in/9XM/ORIGIN/index.m3u8
 B4U Music (S1) | Music | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_412382642cb04f0ba233cfedca6163c1_goplay_b4u_music.png | https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8
+B4U Music (S2) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-music.png | https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
 # B4U Music (S2) | Music | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_412382642cb04f0ba233cfedca6163c1_goplay_b4u_music.png | http://live.balajibroadband.com:3500/live/183.m3u8
+Mastiii | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mastiii.png | https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
 # MTV HD+ | Music | http://live.balajibroadband.com/jtvimage/MTV_HD_Plus.png | http://live.balajibroadband.com:3500/live/1145.m3u8
+MTV India (S1) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mtv-india-hd-720p.png | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
+MTV India (S2) | Music | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_79fbc39a1e2b6627305b440da7c524d7_playmist_mtv_400x400.jpg | https://tvsen6.aynaott.com/mtv/index.m3u8
 # Music India | Music | http://live.balajibroadband.com/jtvimage/Music_India.png | http://live.balajibroadband.com:3500/live/250.m3u8
+Music India (S1) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/music-india.png | https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
+Music India (S2) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/music-india.png | https://cdn.pishow.tv/ott/live/226/master.m3u8
+YRF Music (S1) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/yrf-music.png | https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+YRF Music (S2) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/yrf-music.png | https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 Zing | Music | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_1a3929a056d16fc2e291a1dbc6efe9bd_goplay_b7d41c66_4a92_4220_82f2_3b2dd2886560.png | https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8
 # Zoom | Music | http://live.balajibroadband.com/jtvimage/Zoom.png | http://live.balajibroadband.com:3500/live/592.m3u8
+Zoom (S1) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zoom-tv.png | https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+Zoom (S2) | Music | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zoom-tv.png | https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 
 # ==========================================
 #      ENGLISH MOVIES & ENTERTAINMENT
 # ==========================================
+Action Hollywood Movies | English Movies | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/action-hollywood-movies.png | https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+AMC | English Movies | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_9db50b3bbf28a42f76b50d120b2e1db0_playmist_amc_400x400.jpg | https://tvsen6.aynaott.com/sdgavberybaeby/index.m3u8
 # Colors Infinity HD | English Movies | http://live.balajibroadband.com/jtvimage/Colors_Infinity_HD.png | http://live.balajibroadband.com:3500/live/1158.m3u8
+EPIX TV | English Movies | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_322ff67121137078dae63e65d4c72530_playmist_epix_tv400x400.jpg | https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
+FX TV | English Movies | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_aac39f78c7d0e3df940fda4299217e86_playmist_fx_tv400x400.jpg | https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8
 HBO 2 | English Movies | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2e95a01c1a6b96b71670420cfd9d8cbc_playmist_hbo_2400x400.jpg | https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
 # MN+ HD | English Movies | http://live.balajibroadband.com/jtvimage/MNPLUS.png | http://live.balajibroadband.com:3500/live/477.m3u8
 # MNX HD | English Movies | http://live.balajibroadband.com/jtvimage/Movies_Now2_HD.png | http://live.balajibroadband.com:3500/live/877.m3u8
@@ -190,16 +297,24 @@ Zee Cafe | English Movies | https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/
 #        INTERNATIONAL ENTERTAINMENT
 # ==========================================
 Arirang World | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/06/08/thumbnails_09c28ab85b66ae893a84cf44a6f57a49_goplay_thumbnail_copy.jpg?w=256 | https://drk6xq0vhn.gpcdn.net/hls/arirang_world_720/index.m3u8
+Ary Digital | Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/arydigital.png | https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
+CBS TV | Entertainment | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5cd9688088c2f3b2201b17378bc5081c_playmist_cbs_tv_400x400.jpg | https://tvsen3.aynaott.com/34fJSjZP/index.m3u8
+Green Entertainment | Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/greenentertainment.png | https://cdn4.mjunoon.tv:8087/streamtest/166M/chunks.m3u8
 HUM Masala | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_52beceb4e6630503fb7bbae78c8e40b1_goplay_a2b8c319049127765bb9e0eea3f5.png | https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8
-HUM Sitaray | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_3e4d2bdc0a208332c7748f5376d1413d_goplay_hum_sitaray_logo.png | https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
+HUM Sitaray (S1) | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_3e4d2bdc0a208332c7748f5376d1413d_goplay_hum_sitaray_logo.png | https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
+HUM Sitaray (S2) | Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/hum-sitaray.png | https://j6nfugukcl.gpcdn.net/tile_2/master.m3u8
 Hum TV (S1) | Entertainment | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-11-05/images_868f4d3f6f0045f3563707cd0187548f_playmist_hum_tv_logo.jpg | https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
 Hum TV (S2) | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_e06d0f8c28fe786e08af5fef0401be0d_goplay_1765932.png | https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
+Hum TV (S3) | Entertainment | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/hum-tv.png | https://j6nfugukcl.gpcdn.net/tile_3/master.m3u8
 iFilm | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_051cb21d4a66fd2d5a8cc36df5fb3c5d_goplay_irib_ifilm.webp | https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8
 KBS World | Entertainment | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_2451ada72fcf1bd5a847a83c3a3ae860_goplay_thumbnail_1.png | https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
+TBS | Entertainment | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_64997e6c4161118a346f672c2c7aaefd_playmist_tbs_400x400.jpg | https://tvsen6.aynaott.com/tbs/index.m3u8
+USA TV | Entertainment | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5a24c9ea31ddb4a1dd46cc0f11b79c8e_playmist_usa_tv_400x400.jpg | https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8
 
 # ==========================================
 #                   KIDS
 # ==========================================
+Baby Shark TV | Kids | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/baby-shark-tv.png | https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
 Cartoon Network HD | Kids | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b299095de3e172c50d5aed933c0cde4e_goplay_cn_hd.png | https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
 # Cartoon Network HD+ English | Kids | https://assets-prod.services.toffeelive.com/1y6e-JQBv9knK3AHNDWb/posters/ee9ba01b-1bcf-436b-b273-7b857f0810fb.webp | http://live.balajibroadband.com:3500/live/1079.m3u8
 # Cartoon Network HD+ Hindi | Kids | https://assets-prod.services.toffeelive.com/1y6e-JQBv9knK3AHNDWb/posters/ee9ba01b-1bcf-436b-b273-7b857f0810fb.webp | http://live.balajibroadband.com:3500/live/3436.m3u8
@@ -209,67 +324,116 @@ Disney Channel (S1) | Kids | https://upload.wikimedia.org/wikipedia/commons/f/ff
 # Disney International HD | Kids | http://live.balajibroadband.com/jtvimage/Disney_International_HD.png | http://live.balajibroadband.com:3500/live/1375.m3u8
 # Disney Junior | Kids | http://live.balajibroadband.com/jtvimage/Disney_Junior.png | http://live.balajibroadband.com:3500/live/1374.m3u8
 # Duck TV | Kids | http://live.balajibroadband.com/jtvimage/DuckTV.png | http://live.balajibroadband.com:3500/live/3537.m3u8
+Duck TV | Kids | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/duck-tv.png | https://d6lk10bkdgfae.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n0stmvwxmsf5c/playlist.m3u8
+Duronto TV | Kids | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/duronto-tv-2b3c7dd202.png | https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8
 # Hungama TV | Kids | http://live.balajibroadband.com/jtvimage/Hungama.png | http://live.balajibroadband.com:3500/live/1391.m3u8
+LooLoo Kids TV | Kids | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/looloo-kids-tv-db6956ffa1f60c1b4d8b.png | https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
+Moonbug Kids (S1) | Kids | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_4be00646d9e8f7a973d43b52166407ff_playmist_moonbug_kids400x400.jpg | https://moonbug-rokuus.amagi.tv/playlist.m3u8
+Moonbug Kids (S2) | Kids | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/moonbug-kids.png | https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
+Mr Bean Animated | Kids | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mr-bean-animated.png | https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
 # Nick HD+ | Kids | http://live.balajibroadband.com/jtvimage/Nick_HD_Plus.png | http://live.balajibroadband.com:3500/live/1226.m3u8
 # Nick Hindi | Kids | http://live.balajibroadband.com/jtvimage/Nick_Hindi.png | http://live.balajibroadband.com:3500/live/545.m3u8
 # Nick Jr. | Kids | http://live.balajibroadband.com/jtvimage/Nick_Junior.png | http://live.balajibroadband.com:3500/live/544.m3u8
+Nick Jr. | Kids | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nick-jr.png | https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+PBS Kids (S1) | Kids | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_ab1b8e6f265620cd2720adc23bd2ba0e_playmist_pbs_kids_400x400.jpg | https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
+PBS Kids (S2) | Kids | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pbs-kids.png | https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 # Pogo Hindi | Kids | https://assets-prod.services.toffeelive.com/ny6W-JQBv9knK3AHujXC/posters/7e7c2afe-a663-4c09-983a-2d0fa0f1ca9a.webp | http://live.balajibroadband.com:3500/live/559.m3u8
 # Sonic Hindi | Kids | http://live.balajibroadband.com/jtvimage/sonic_Hindi.png | http://live.balajibroadband.com:3500/live/815.m3u8
 # Sony YAY! Hindi | Kids | https://assets-prod.services.toffeelive.com/IC5_-JQBv9knK3AHFDXh/posters/36df4012-80f2-4a98-9970-3b663f62093f.webp | http://live.balajibroadband.com:3500/live/872.m3u8
 # Super Hungama | Kids | http://live.balajibroadband.com/jtvimage/Super_Hungama.png | http://live.balajibroadband.com:3500/live/1392.m3u8
+The Jungle Book | Kids | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/verified-the-jungle-book-1080p-7ab3a6112f.png | https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
 
 # ==========================================
 #          DOCUMENTARY & LIFESTYLE
 # ==========================================
-Animal Planet HD | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_dfc9c7b10c3d0dcc31d2300bd449e47c_goplay_animal_planet_hd.png | https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
+Animal Planet HD (S1) | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_dfc9c7b10c3d0dcc31d2300bd449e47c_goplay_animal_planet_hd.png | https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
+Animal Planet HD (S2) | Documentary | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a49ebd8c1eabd8e7cc20297a0fda92f5_playmist_animal_planet_hd_400x400.jpg | https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8
+Animal Planet HD (S3) | Documentary | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/animal-planet.png | https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8
 # Animal Planet HD English | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_dfc9c7b10c3d0dcc31d2300bd449e47c_goplay_animal_planet_hd.png | http://live.balajibroadband.com:3500/live/286.m3u8
 # Animal Planet HD Hindi | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_dfc9c7b10c3d0dcc31d2300bd449e47c_goplay_animal_planet_hd.png | http://live.balajibroadband.com:3500/live/3451.m3u8
+BBC Earth | Documentary | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bbc-earth.png | https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 Cooking TV | Lifestyle | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_f5344290cda1e9555c30db58c4e3d00e_playmist_cooking_tv_400x400.jpg | https://tvsen3.aynaott.com/s2FwmdbM/index.m3u8
-Discovery HD | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png | https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
+Discovery Family | Documentary | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_2df08c319ac7e461f3544ff1e9f5bfae_playmist_discovery_family_400x400.jpg | https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
+Discovery HD (S1) | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png | https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
+Discovery HD (S2) | Documentary | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e6222cfb0e0f7e22736f3496cc98a897_playmist_discovery_hd_400x400.jpg | https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
 # Discovery HD English | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png | http://live.balajibroadband.com:3500/live/463.m3u8
 # Discovery HD Hindi | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png | http://live.balajibroadband.com:3500/live/3444.m3u8
 Discovery Science | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_5e947aae8d9edfdd743ab96b9c4e2c97_goplay_discovery_science.png | https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8
 # Discovery Science English | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_5e947aae8d9edfdd743ab96b9c4e2c97_goplay_discovery_science.png | http://live.balajibroadband.com:3500/live/568.m3u8
 Discovery Turbo (S1) | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9be8394a0123e0ce6f996a2727034a30_goplay_discovery_turbo.png | https://drk6xq0vhn.gpcdn.net/hls/discovery_turbo.m3u8
+Discovery Turbo (S2) | Documentary | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_fc6169a315d90d5bdd68fdfe4e35d2c1_playmist_discovery_turbo_400x400.jpg | https://tvsen3.aynaott.com/9tYGMmMS/index.m3u8
 # Discovery Turbo (S2) | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9be8394a0123e0ce6f996a2727034a30_goplay_discovery_turbo.png | http://live.balajibroadband.com:3500/live/541.m3u8
 # Food Food | Lifestyle | http://live.balajibroadband.com/jtvimage/Food_Food.png | http://live.balajibroadband.com:3500/live/561.m3u8
+Food Network | Lifestyle | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7965b8693481f770bcd710f96cc6ea47_playmist_food_network_400x400.jpg | https://tvsen3.aynaott.com/7hm4TfVp/index.m3u8
+HGTV | Lifestyle | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e727287c291ebe1268550825f531f57c_playmist_hgtv_400x400.jpg | https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8
 History TV | Documentary | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5996545c3aa998805349c10a3677c877_playmist_history_channel_400x400.jpg | https://tvsen3.aynaott.com/np3JstRE/index.m3u8
 # History TV18 HD | Documentary | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5996545c3aa998805349c10a3677c877_playmist_history_channel_400x400.jpg | http://live.balajibroadband.com:3500/live/146.m3u8
 # History TV18 HD Hindi | Documentary | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5996545c3aa998805349c10a3677c877_playmist_history_channel_400x400.jpg | http://live.balajibroadband.com:3500/live/578.m3u8
+History TV18 Hindi | Documentary | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/history-tv18.png | https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
 Investigation Discovery HD | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png | https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
 # Investigation Discovery HD English | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png | http://live.balajibroadband.com:3500/live/3435.m3u8
 # Investigation Discovery HD Hindi | Documentary | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png | http://live.balajibroadband.com:3500/live/3434.m3u8
 # Nat Geo Wild HD | Documentary | http://live.balajibroadband.com/jtvimage/Nat_Geo_Wild_HD.png | http://live.balajibroadband.com:3500/live/1332.m3u8
 # National Geographic HD | Documentary | http://live.balajibroadband.com/jtvimage/National_Geographic_HD.png | http://live.balajibroadband.com:3500/live/1335.m3u8
+Nat Geo TV | Documentary | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_25b786047244481532eb505dfba85580_playmist_nat_geo_tv_400x400.jpg | https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
 # Sony BBC Earth HD | Documentary | https://assets-prod.services.toffeelive.com/MC6C-JQBv9knK3AHUzUT/posters/a8c32fd3-2ba7-437c-85ac-de2f1b2fa6ca.webp | http://live.balajibroadband.com:3500/live/852.m3u8
 TLC HD (S1) | Lifestyle | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg | https://tvsen3.aynaott.com/EJagkNL2/index.m3u8
 TLC HD (S2) | Lifestyle | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_538220b15d27632ae165c68563f01227_goplay_tlc_hd.png | https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
 # TLC HD English | Lifestyle | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_538220b15d27632ae165c68563f01227_goplay_tlc_hd.png | http://live.balajibroadband.com:3500/live/479.m3u8
 Travel Channel | Lifestyle | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_053d8306bf2a107696349e9a93083e6b_playmist_travel_channel_400x400.jpg | https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8
 # Travelxp HD | Lifestyle | http://live.balajibroadband.com/jtvimage/Travel_XP_HD.png | http://live.balajibroadband.com:3500/live/164.m3u8
+Travel XP (S1) | Lifestyle | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5196b31badd89d9bba61ff57c49fb73b_playmist_travel_xp400x400.jpg | https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
+Travel XP (S2) | Lifestyle | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/travel-xp.png | https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 
 # ==========================================
 #            INTERNATIONAL NEWS
 # ==========================================
+ABC News | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a806cf1e3ba0981e00a8f340fab8a6f8_playmist_abc_news_400x400.jpg | https://tvsen6.aynaott.com/ABCxzdsdNews/index.m3u8
 AccuWeather | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a220fac6da08a832112ea4603c9a3c33_playmist_accu_weather_400x400.jpg | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
 Al Jazeera (S1) | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c8ecdf803a94e7b04619fb573f201146_playmist_aljazeera_news400x400.jpg | https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 Al Jazeera (S2) | News | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_ffa66f6c95774c36936ff28678431ef7_goplay_aljazeera.png | https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int.m3u8
+Al Jazeera (S3) | News | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/al-jazeera.png | https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
 BBC News | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_bea6d56aa19a59e2bc272736880a97f3_playmist_bbc_news_400x400.jpg | https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
+Bloomberg TV | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e7674693d1fdcfada9523f3b4315d417_playmist_bloomberg_tv_400x400.jpg | https://tvsen6.aynaott.com/bloombergtv/index.m3u8
 CNA | News | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_d059425e25c48416a4c968db0c9b02c6_goplay_cna_new_logosvg.webp | https://drk6xq0vhn.gpcdn.net/hls/cna_sd.m3u8
+CNBC TV | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e67654cc3d37f4eda1a16709b2b88f6d_playmist_cnbc_tv_400x400.jpg | https://tvsen6.aynaott.com/xdhsjujhxdjujzsrtu/index.m3u8
 CNN (S1) | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_3ce5ce236141274767c8ee8148b88a5d_playmist_cnn_400x400.jpg | https://tvsen6.aynaott.com/cnndrhzdrhdhhbg/index.m3u8
 CNN (S2) | News | https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_1dcd2141e57fbf909cf78b9c5e450900_goplay_cnn.png | https://drk6xq0vhn.gpcdn.net/hls/cnn_sd.m3u8
-DW | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_e9cbcb0f33668b33e4b5dd06143aa1c6_playmist_dw400x400.jpg | https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
+DW (S1) | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_e9cbcb0f33668b33e4b5dd06143aa1c6_playmist_dw400x400.jpg | https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
+DW (S2) | News | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dw-news.png | https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
+Fox News | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_8d6efb719d7295f50d5cbb49e3a11a0f_playmist_fox_news400x400.jpg | https://tvsen6.aynaott.com/foxnewszsderh/index.m3u8
+India Today | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c7e1c6e2ec548dee61a1a754955b76e1_playmist_india_today400x400.jpg | https://feeds.intoday.in/hltapps/api/master.m3u8
+MSNBC News | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/67dd95c4ed1caa52d3cfec21c4177782.jpg | https://tvsen6.aynaott.com/msnbcxfdsthsdth/index.m3u8
+Sky News | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_245b453c334a625e5049ee95e8a1eb13_playmist_sky_news_400x400.jpg | https://tvsen5.aynaott.com/skynews/index.m3u8
+Wion | News | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_af4d270a6fc7246b2dc185399cce7dbd_playmist_wion_400x400.jpg | https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 
 # ==========================================
 #                  SPORTS
 # ==========================================
 A Sports | Sports | https://a-sports.tv/assets/img/logo/favicon.png | https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
-beIN Sports 1 | Sports | https://i.imgur.com/RLrMBlm.png | https://edge22.358598.ir.cdn.ir/hls2/bein1.m3u8
-beIN Sports XTRA 2 | Sports | https://i.ibb.co/HT49GPmB/XTRA-2.png | https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
-Cricket Gold | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg | https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
+Bahrain Sports 1 | Sports | https://s3.aynaott.com/storage/0ec8d8b83b191cf915316a1751c8787e | https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+Bahrain Sports 2 (S1) | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_d0852f6f8708108efafbae1e1b32564f_playmist_bahrain_sports_1_400x400.jpg | https://tvsen6.aynaott.com/BahrainSports2/index.m3u8
+Bahrain Sports 2 (S2) | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bahrain-sports-2.png | https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+beIN Sports 1 (S1) | Sports | https://i.imgur.com/RLrMBlm.png | https://edge22.358598.ir.cdn.ir/hls2/bein1.m3u8
+beIN Sports 1 (S2) | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg | https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8
+beIN Sports XTRA 2 (S1) | Sports | https://i.ibb.co/HT49GPmB/XTRA-2.png | https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
+beIN Sports XTRA 2 (S2) | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bein-sports-xtra.png | https://bein-esp-xumo.amagi.tv/playlist.m3u8
+Cricket Gold (S1) | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg | https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
+Cricket Gold (S2) | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/cricket-gold.png | https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
+DD Sports (S1) | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-sports-fb997548.png | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+DD Sports (S2) | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-sports-fb997548.png | https://cdn.pishow.tv/ott/live/1161/master.m3u8
+ESPN 4 | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/espn-4-latin-america-36fdd20088255ff1effc.png | https://s2.bufaloweb.com/bufalo6/index.m3u8
+ESPN 5 | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/espn-5-latin-america-9728fabc58979185abf9.png | https://s2.bufaloweb.com/bufalo7/index.m3u8
+ESPN 6 | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/espn-6-latin-america-d2cb135b2b4f86ef5cd3.png | https://s2.bufaloweb.com/bufalo8/index.m3u8
 Eurosport HD (S1) | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a4ea42a165b75f1bdc41852e20ebe446_goplay_euro_sports_hd.png | https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 # Eurosport HD (S2) | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a4ea42a165b75f1bdc41852e20ebe446_goplay_euro_sports_hd.png | http://live.balajibroadband.com:3500/live/875.m3u8
+FIFA+ (S1) | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bcc9699c8a3c8faf509c92e9280e576f.jpg | https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
+FIFA+ (S2) | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fifa.png | https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 GE TV | Sports | https://i.ibb.co/WGXHDnF/logo-ge-fast.png | https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
+Goal TV | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goal-tv-237cfbed.png | https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
+Golf Channel | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_bf450d05727fd678bee456e883af98e8_playmist_golf_channel_400x400.jpg | https://tvsen6.aynaott.com/golfchannelxdfthsryh/index.m3u8
+NBC Sports | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nbc-sports-us.png | https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
+NFL Network | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_cadf0a534c4de626332004067cee3103_playmist_nfl_network400x400.jpg | https://tvsen6.aynaott.com/nflftrjxjkfykjk/index.m3u8
 Real Madrid TV | Sports | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
 Sony Ten Cricket | Sports | https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png | https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 Sony Ten Sports 1 HD (S1) | Sports | https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
@@ -279,6 +443,10 @@ Sony Ten Sports 2 HD (S1) | Sports | https://xstreamcp-assets-msp.streamready.in
 # Sony Ten Sports 3 HD Hindi | Sports | http://live.balajibroadband.com/jtvimage/Ten3_HD.png | http://live.balajibroadband.com:3500/live/892.m3u8
 Sony Ten Sports 5 HD (S1) | Sports | https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5/images/LOGO_HD/image.png | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 # Sony Ten Sports 5 HD (S2) | Sports | https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5/images/LOGO_HD/image.png | http://live.balajibroadband.com:3500/live/155.m3u8
+Star Sports 1 Hindi | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-sports-1-hindi.png | https://starsportshindiii.pages.dev/index.m3u8
 T Sports HD (S1) | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg | https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
-Ten Sports HD Pakistan | Sports | https://robitv.com/lpassets/img/tvlogo/tvpng/ten_sports.png | https://live.msnetworks.net/ten-sports/master.m3u8
+Ten Sports HD Pakistan (S1) | Sports | https://robitv.com/lpassets/img/tvlogo/tvpng/ten_sports.png | https://live.msnetworks.net/ten-sports/master.m3u8
+Ten Sports HD Pakistan (S2) | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ten-sports-pakistan-34682c032cf2dc5d12e9.png | https://live.incableinternet.com/ten-sports/master.m3u8
 TNT Sports 1 | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_4af9a282522f487a6ed41692f99baad6_playmist_tnt_sports_1400x400.jpg | https://tvsen5.aynaott.com/asdfadsf/index.m3u8
+UFC | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ufc-tv.png | https://linear-893.frequency.stream/dist/plex/893/hls/master.m3u8
+WWE Superstar Central | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/wwe-superstar-central-2c9ca1325e.png | https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
