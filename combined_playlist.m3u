@@ -1,6 +1,6 @@
 #EXTM3U
 # Developer: Farabi Ahmed Shakil
-# Last Update: 13-Dec-2026 12:00 PM
+# Last Update: 14-Dec-2026 12:11 PM
 # Total Channels: 398
 
 #EXTINF:-1 tvg-logo="https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp" group-title="Promo",Farabi TV
@@ -172,7 +172,7 @@ https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2cpHJKq.png" group-title="Bangla",Nagorik TV
-http://sm-monirul.top/ultra/live.php?id=nagorik_tv_hd&sm=.m3u8
+https://stream-through-spark.lovable.app/api/proxy?u=http%3A%2F%2F2nd.sm-monirul.top%2F%40sm_iptv_bd%2Flive.php%3Fid%3DNAGORIK.TV.HD%26sm%3D.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a401495935874d01a5dcd992c40c3a2d_playmist_news24.png" group-title="Bangla",News24
 https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8
