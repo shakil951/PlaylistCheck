@@ -1,6 +1,6 @@
 #EXTM3U
 # Developer: Farabi Ahmed Shakil
-# Last Update: 19-Dec-2026 01:37 PM
+# Last Update: 21-Dec-2026 01:37 PM
 # Total Channels: 275
 
 #EXTINF:-1 tvg-logo="https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp" group-title="Promo",Farabi TV
@@ -22,7 +22,7 @@ https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
 https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c788f2e0bc6f83a4fdde6022843368a_playmist_atn_news_400x400.jpg" group-title="Bangla",ATN News
-https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8
+https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8fd7517559098b744a0595d094228d8d_playmist_bangla_tv_400x400.jpg" group-title="Bangla",Bangla TV (S1)
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
@@ -82,7 +82,7 @@ https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_f38ba3f3f90338a11e3004e52cf804af_playmist_dbc_news_400x400.jpg" group-title="Bangla",DBC News
-https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8
+https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/F62GUqS.png" group-title="Bangla",Deepto TV (S1)
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
@@ -535,7 +535,7 @@ https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_9db50b3bbf28a42f76b50d120b2e1db0_playmist_amc_400x400.jpg" group-title="English Movies",AMC
-https://tvsen6.aynaott.com/sdgavberybaebyASDDFsgf/index.m3u8
+https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_322ff67121137078dae63e65d4c72530_playmist_epix_tv400x400.jpg" group-title="English Movies",EPIX TV
 https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
@@ -667,13 +667,13 @@ https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
 https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg" group-title="Lifestyle",TLC HD (S1)
-https://tvsen6.aynaott.com/tlc_hd/index.m3u8
+https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_538220b15d27632ae165c68563f01227_goplay_tlc_hd.png" group-title="Lifestyle",TLC HD (S2)
 https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_053d8306bf2a107696349e9a93083e6b_playmist_travel_channel_400x400.jpg" group-title="Lifestyle",Travel Channel
-https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8
+https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5196b31badd89d9bba61ff57c49fb73b_playmist_travel_xp400x400.jpg" group-title="Lifestyle",Travel XP (S1)
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
@@ -705,7 +705,7 @@ https://tvsen6.aynaott.com/bloombergtv/index.m3u8
 #EXTINF:-1 tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_d059425e25c48416a4c968db0c9b02c6_goplay_cna_new_logosvg.webp" group-title="News",CNA
 https://drk6xq0vhn.gpcdn.net/hls/cna_sd.m3u8
 
-#EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e67654cc3d37f4eda1a16709b2b88a5d_playmist_cnbc_tv_400x400.jpg" group-title="News",CNBC TV
+#EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e67654cc3d37f4eda1a16709b2b88f6d_playmist_cnbc_tv_400x400.jpg" group-title="News",CNBC TV
 https://tvsen6.aynaott.com/xdhsjujhxdjujzsrtu/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_3ce5ce236141274767c8ee8148b88a5d_playmist_cnn_400x400.jpg" group-title="News",CNN (S1)
