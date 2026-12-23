@@ -1,7 +1,7 @@
 # ==========================================
 #                   PROMO
 # ==========================================
-Farabi TV | Promo | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/Person_creating_branding_video_1080p_20261012145302.mp4
+# Farabi TV | Promo | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/ic_logo_farabi.webp | https://pub-524b20a447f8474c929050d2def3f09c.r2.dev/Person_creating_branding_video_1080p_20261012145302.mp4
 
 # ==========================================
 #                 BANGLADESH
