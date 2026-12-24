@@ -354,7 +354,6 @@ FIFA+ (S2) | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/
 FOX Sports | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fox-sports.png | https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 Goal TV | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goal-tv-237cfbed.png | https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 Golf Channel | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_bf450d05727fd678bee456e883af98e8_playmist_golf_channel_400x400.jpg | https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8
-Kabaddi 24x7 | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/kabaddi-24x7.png | https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
 M Sports | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/m-sports.png | https://cdn.rabta.stream/M-Sports/index.m3u8
 NBC Sports | Sports | https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nbc-sports-us.png | https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 NFL Network | Sports | https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_cadf0a534c4de626332004067cee3103_playmist_nfl_network400x400.jpg | https://tvsen6.aynaott.com/nflftrjxjkfykjk/index.m3u8
